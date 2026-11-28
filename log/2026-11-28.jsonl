@@ -14,3 +14,7 @@
 {"time": "2026-11-28 20:49:45.969179", "kind": "info", "text": "KATSU Live gestart · account 53090711 (demo, EUR) · stand orders · lots {'EURUSD': 0.1, 'GBPUSD': 0.1, 'XAUUSD': 0.02}"}
 {"time": "2026-11-28 21:00:16.156395", "kind": "scan", "text": "scan tot 28-11 21:00 · 0 nieuw, 0 gemist · 13.3s"}
 {"time": "2026-11-28 21:15:12.130340", "kind": "scan", "text": "scan tot 28-11 21:15 · 0 nieuw, 0 gemist · 11.9s"}
+{"time": "2026-11-28 21:30:15.291991", "kind": "scan", "text": "scan tot 28-11 21:30 · 0 nieuw, 0 gemist · 11.5s"}
+{"time": "2026-11-28 21:45:18.004299", "kind": "scan", "text": "scan tot 28-11 21:45 · 0 nieuw, 0 gemist · 10.9s"}
+{"time": "2026-11-28 22:00:10.086914", "kind": "scan", "text": "scan tot 28-11 22:00 · 0 nieuw, 0 gemist · 12.5s"}
+{"time": "2026-11-28 22:15:13.744866", "kind": "scan", "text": "scan tot 28-11 22:15 · 0 nieuw, 0 gemist · 11.1s"}

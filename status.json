@@ -1,6 +1,6 @@
 {
- "tijd_server": "2026-12-01 00:18:03.721154",
- "tijd_utc": "2026-11-30T22:18:03+00:00",
+ "tijd_server": "2026-12-01 01:18:04.982247",
+ "tijd_utc": "2026-11-30T23:18:05+00:00",
  "verbonden": true,
  "niet_verbonden_sinds": null,
  "stand": "orders",
@@ -13,7 +13,7 @@
   "balance": 4989.84,
   "equity": 4981.33
  },
- "laatste_scan": "2026-12-01 00:15:11.224829",
+ "laatste_scan": "2026-12-01 01:15:10.128263",
  "open_trades": [
   "T1-XAU-2611301715-1"
  ],

@@ -1,6 +1,6 @@
 {
- "tijd_server": "2026-11-30 23:17:54.989949",
- "tijd_utc": "2026-11-30T21:17:55+00:00",
+ "tijd_server": "2026-12-01 00:18:03.721154",
+ "tijd_utc": "2026-11-30T22:18:03+00:00",
  "verbonden": true,
  "niet_verbonden_sinds": null,
  "stand": "orders",
@@ -10,10 +10,10 @@
   "server": "ICMarketsSC-Demo",
   "demo": true,
   "currency": "EUR",
-  "balance": 4975.05,
-  "equity": 4975.05
+  "balance": 4989.84,
+  "equity": 4981.33
  },
- "laatste_scan": "2026-11-30 23:15:10.116439",
+ "laatste_scan": "2026-12-01 00:15:11.224829",
  "open_trades": [
   "T1-XAU-2611301715-1"
  ],

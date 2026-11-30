@@ -75,3 +75,12 @@
 {"time": "2026-11-30 17:00:47.611784", "kind": "wacht", "text": "ZONE · GBPUSD · SHORT: geparkeerd: er loopt nu een trade van deze setup op dit pair", "order": "ZONE-GBP-2611271715-1", "discord": true}
 {"time": "2026-11-30 17:15:18.101451", "kind": "scan", "text": "scan tot 30-11 17:15 · 1 nieuw, 0 gemist · 16.0s"}
 {"time": "2026-11-30 17:15:18.101451", "kind": "geplaatst", "text": "T1 · XAUUSD · LONG: limiet 3631.27 · SL 3607.19 · TP 3665.73 · 0.02 lot · geldig tot 480 M15-candles", "order": "T1-XAU-2611301715-1", "discord": true}
+{"time": "2026-11-30 17:19:05.920754", "kind": "gesloten", "text": "ZONE · GBPUSD · LONG: gesloten (TP) op 1.30349 · +1.95R · +16.9 pips · +14.86", "order": "ZONE-GBP-2611232115-1", "discord": true}
+{"time": "2026-11-30 17:19:05.920754", "kind": "info", "text": "ZONE · GBPUSD · SHORT: lopende trade is dicht, order terug naar de broker", "order": "ZONE-GBP-2611271515-1", "discord": false}
+{"time": "2026-11-30 17:19:05.920754", "kind": "geplaatst", "text": "ZONE · GBPUSD · SHORT: limiet 1.31285 · SL 1.31358 · TP 1.31139 · 0.1 lot · geldig tot 2026-12-04 15:15:00", "order": "ZONE-GBP-2611271515-1", "discord": true}
+{"time": "2026-11-30 17:19:05.920754", "kind": "info", "text": "ZONE · GBPUSD · SHORT: lopende trade is dicht, order terug naar de broker", "order": "ZONE-GBP-2611271715-1", "discord": false}
+{"time": "2026-11-30 17:19:05.920754", "kind": "geplaatst", "text": "ZONE · GBPUSD · SHORT: limiet 1.31135 · SL 1.31254 · TP 1.30897 · 0.1 lot · geldig tot 2026-12-04 17:15:00", "order": "ZONE-GBP-2611271715-1", "discord": true}
+{"time": "2026-11-30 17:30:16.477185", "kind": "scan", "text": "scan tot 30-11 17:30 · 0 nieuw, 0 gemist · 20.7s"}
+{"time": "2026-11-30 17:45:10.909503", "kind": "scan", "text": "scan tot 30-11 17:45 · 0 nieuw, 0 gemist · 21.1s"}
+{"time": "2026-11-30 18:00:13.726423", "kind": "scan", "text": "scan tot 30-11 18:00 · 0 nieuw, 0 gemist · 23.4s"}
+{"time": "2026-11-30 18:15:19.296856", "kind": "scan", "text": "scan tot 30-11 18:15 · 0 nieuw, 0 gemist · 22.3s"}

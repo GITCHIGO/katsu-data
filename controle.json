@@ -1,9 +1,9 @@
 {
  "start": "2026-10-21 08:30:00",
  "signalen": {
-  "backtest": 42,
-  "live": 42,
-  "gelijk": 42,
+  "backtest": 44,
+  "live": 44,
+  "gelijk": 44,
   "pct": 1.0,
   "alleen_backtest": [],
   "alleen_live": []
@@ -316,6 +316,23 @@
    "status": "gelijk"
   },
   {
+   "key": "Zone GBPUSD|GBPUSD|2026-11-23 21:15|LONG|1.301820",
+   "setup": "ZONE",
+   "markt": "GBPUSD",
+   "t_sig": "2026-11-23 21:15",
+   "richting": "LONG",
+   "bt_fill": 1.30182,
+   "bt_uit": "TP",
+   "bt_R": 1.9058823529411784,
+   "live_fill": 1.3018,
+   "live_uit": "TP",
+   "live_R": 1.947575360419397,
+   "slippage_pips": -0.1999999999990898,
+   "commissie": -0.66,
+   "swap": 0.0,
+   "status": "gelijk"
+  },
+  {
    "key": "Test #1 (FVG)|EURUSD|2026-11-24 17:30|SHORT|1.097209",
    "setup": "T1",
    "markt": "EURUSD",
@@ -367,7 +384,7 @@
    "status": "gelijk"
   }
  ],
- "overeenkomst": 0.9,
- "n_trades": 20,
- "n_gelijk": 18
+ "overeenkomst": 0.9047619047619048,
+ "n_trades": 21,
+ "n_gelijk": 19
 }

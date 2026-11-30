@@ -84,3 +84,8 @@
 {"time": "2026-11-30 17:45:10.909503", "kind": "scan", "text": "scan tot 30-11 17:45 · 0 nieuw, 0 gemist · 21.1s"}
 {"time": "2026-11-30 18:00:13.726423", "kind": "scan", "text": "scan tot 30-11 18:00 · 0 nieuw, 0 gemist · 23.4s"}
 {"time": "2026-11-30 18:15:19.296856", "kind": "scan", "text": "scan tot 30-11 18:15 · 0 nieuw, 0 gemist · 22.3s"}
+{"time": "2026-11-30 18:25:53.363475", "kind": "gevuld", "text": "T1 · XAUUSD · LONG: gevuld op 3631.09 · SL 3607.19 · TP 3665.73", "order": "T1-XAU-2611301715-1", "discord": true}
+{"time": "2026-11-30 18:30:13.727827", "kind": "scan", "text": "scan tot 30-11 18:30 · 0 nieuw, 0 gemist · 22.2s"}
+{"time": "2026-11-30 18:45:17.938964", "kind": "scan", "text": "scan tot 30-11 18:45 · 0 nieuw, 0 gemist · 14.1s"}
+{"time": "2026-11-30 19:00:19.927221", "kind": "scan", "text": "scan tot 30-11 19:00 · 0 nieuw, 0 gemist · 19.3s"}
+{"time": "2026-11-30 19:15:11.050334", "kind": "scan", "text": "scan tot 30-11 19:15 · 0 nieuw, 0 gemist · 16.5s"}

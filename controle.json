@@ -382,9 +382,26 @@
    "commissie": -0.66,
    "swap": 0.0,
    "status": "gelijk"
+  },
+  {
+   "key": "Test #1 (FVG)|XAUUSD|2026-11-30 17:15|LONG|3631.273520",
+   "setup": "T1",
+   "markt": "XAUUSD",
+   "t_sig": "2026-11-30 17:15",
+   "richting": "LONG",
+   "bt_fill": 3631.2735199999997,
+   "bt_uit": "loopt",
+   "bt_R": null,
+   "live_fill": 3631.09,
+   "live_uit": "loopt",
+   "live_R": null,
+   "slippage_pips": -1.8351999999958934,
+   "commissie": null,
+   "swap": null,
+   "status": "gelijk (loopt)"
   }
  ],
- "overeenkomst": 0.9047619047619048,
- "n_trades": 21,
- "n_gelijk": 19
+ "overeenkomst": 0.9090909090909091,
+ "n_trades": 22,
+ "n_gelijk": 20
 }

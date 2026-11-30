@@ -65,3 +65,13 @@
 {"time": "2026-11-30 15:45:17.910572", "kind": "scan", "text": "scan tot 30-11 15:45 · 0 nieuw, 0 gemist · 16.8s"}
 {"time": "2026-11-30 16:00:16.147308", "kind": "scan", "text": "scan tot 30-11 16:00 · 0 nieuw, 0 gemist · 18.3s"}
 {"time": "2026-11-30 16:15:15.992833", "kind": "scan", "text": "scan tot 30-11 16:15 · 0 nieuw, 0 gemist · 15.4s"}
+{"time": "2026-11-30 16:30:12.739006", "kind": "scan", "text": "scan tot 30-11 16:30 · 0 nieuw, 0 gemist · 18.6s"}
+{"time": "2026-11-30 16:45:10.006282", "kind": "scan", "text": "scan tot 30-11 16:45 · 0 nieuw, 0 gemist · 18.6s"}
+{"time": "2026-11-30 17:00:10.048257", "kind": "scan", "text": "scan tot 30-11 17:00 · 1 nieuw, 0 gemist · 26.4s"}
+{"time": "2026-11-30 17:00:10.048257", "kind": "geplaatst", "text": "T1 · XAUUSD · LONG: limiet 3617.73 · SL 3607.3 · TP 3638.6 · 0.02 lot · geldig tot 480 M15-candles", "order": "T1-XAU-2611301700-1", "discord": true}
+{"time": "2026-11-30 17:00:10.048257", "kind": "geannuleerd", "text": "T1 · XAUUSD · LONG: TP-niveau eerst geraakt vóór de vulling", "order": "T1-XAU-2611301700-1", "discord": true}
+{"time": "2026-11-30 17:00:47.611784", "kind": "gevuld", "text": "ZONE · GBPUSD · LONG: gevuld op 1.3018 · SL 1.30097 · TP 1.30346", "order": "ZONE-GBP-2611232115-1", "discord": true}
+{"time": "2026-11-30 17:00:47.611784", "kind": "wacht", "text": "ZONE · GBPUSD · SHORT: geparkeerd: er loopt nu een trade van deze setup op dit pair", "order": "ZONE-GBP-2611271515-1", "discord": true}
+{"time": "2026-11-30 17:00:47.611784", "kind": "wacht", "text": "ZONE · GBPUSD · SHORT: geparkeerd: er loopt nu een trade van deze setup op dit pair", "order": "ZONE-GBP-2611271715-1", "discord": true}
+{"time": "2026-11-30 17:15:18.101451", "kind": "scan", "text": "scan tot 30-11 17:15 · 1 nieuw, 0 gemist · 16.0s"}
+{"time": "2026-11-30 17:15:18.101451", "kind": "geplaatst", "text": "T1 · XAUUSD · LONG: limiet 3631.27 · SL 3607.19 · TP 3665.73 · 0.02 lot · geldig tot 480 M15-candles", "order": "T1-XAU-2611301715-1", "discord": true}

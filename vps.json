@@ -1,11 +1,11 @@
 {
- "verzameld": "2026-12-01T21:18:04+00:00",
- "schijf_vrij_gb": 69.6,
+ "verzameld": "2026-12-01T22:18:16+00:00",
+ "schijf_vrij_gb": 69.0,
  "schijf_totaal_gb": 105.9,
  "waakhond": {
   "probleem": null,
   "uitleg": "alles in orde",
   "sinds": 1795888083.4554973,
-  "laatste_controle": 1796159883.9513104
+  "laatste_controle": 1796163496.3674212
  }
 }

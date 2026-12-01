@@ -72,3 +72,9 @@
 {"time": "2026-12-01 17:15:15.535444", "kind": "scan", "text": "scan tot 01-12 17:15 · 1 nieuw, 0 gemist · 21.8s"}
 {"time": "2026-12-01 17:15:15.535444", "kind": "geplaatst", "text": "T1 · EURUSD · SHORT: limiet 1.0884 · SL 1.08931 · TP 1.08657 · 0.1 lot · geldig tot 480 M15-candles", "order": "T1-EUR-2612011715-1", "discord": true}
 {"time": "2026-12-01 17:15:15.535444", "kind": "geannuleerd", "text": "T1 · EURUSD · SHORT: TP-niveau eerst geraakt vóór de vulling", "order": "T1-EUR-2612011715-1", "discord": true}
+{"time": "2026-12-01 17:30:18.873376", "kind": "scan", "text": "scan tot 01-12 17:30 · 1 nieuw, 0 gemist · 21.6s"}
+{"time": "2026-12-01 17:30:18.873376", "kind": "geplaatst", "text": "T1 · EURUSD · SHORT: limiet 1.0873 · SL 1.08932 · TP 1.08326 · 0.1 lot · geldig tot 480 M15-candles", "order": "T1-EUR-2612011730-1", "discord": true}
+{"time": "2026-12-01 17:35:21.813953", "kind": "gevuld", "text": "T1 · EURUSD · SHORT: gevuld op 1.08729 · SL 1.08932 · TP 1.08323", "order": "T1-EUR-2612011730-1", "discord": true}
+{"time": "2026-12-01 17:45:12.037717", "kind": "scan", "text": "scan tot 01-12 17:45 · 0 nieuw, 0 gemist · 17.5s"}
+{"time": "2026-12-01 18:00:10.990587", "kind": "scan", "text": "scan tot 01-12 18:00 · 0 nieuw, 0 gemist · 20.8s"}
+{"time": "2026-12-01 18:15:15.571183", "kind": "scan", "text": "scan tot 01-12 18:15 · 0 nieuw, 0 gemist · 18.3s"}

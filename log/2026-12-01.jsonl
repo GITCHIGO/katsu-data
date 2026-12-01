@@ -5,3 +5,8 @@
 {"time": "2026-12-01 00:45:17.408284", "kind": "scan", "text": "scan tot 01-12 00:45 · 0 nieuw, 0 gemist · 11.5s"}
 {"time": "2026-12-01 01:00:11.907107", "kind": "scan", "text": "scan tot 01-12 01:00 · 0 nieuw, 0 gemist · 16.8s"}
 {"time": "2026-12-01 01:15:10.128263", "kind": "scan", "text": "scan tot 01-12 01:15 · 0 nieuw, 0 gemist · 13.7s"}
+{"time": "2026-12-01 01:30:15.301471", "kind": "scan", "text": "scan tot 01-12 01:30 · 0 nieuw, 0 gemist · 14.4s"}
+{"time": "2026-12-01 01:45:11.339458", "kind": "scan", "text": "scan tot 01-12 01:45 · 0 nieuw, 0 gemist · 14.5s"}
+{"time": "2026-12-01 02:00:17.391184", "kind": "scan", "text": "scan tot 01-12 02:00 · 0 nieuw, 0 gemist · 25.2s"}
+{"time": "2026-12-01 02:10:55.523220", "kind": "gesloten", "text": "T1 · XAUUSD · LONG: gesloten (SL) op 3607.28 · -1.02R · -238.1 pips · -44.80", "order": "T1-XAU-2611301715-1", "discord": true}
+{"time": "2026-12-01 02:15:15.592349", "kind": "scan", "text": "scan tot 01-12 02:15 · 0 nieuw, 0 gemist · 14.2s"}

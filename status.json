@@ -1,6 +1,6 @@
 {
- "tijd_server": "2026-12-02 18:18:02.953522",
- "tijd_utc": "2026-12-02T16:18:03+00:00",
+ "tijd_server": "2026-12-02 19:18:02.070567",
+ "tijd_utc": "2026-12-02T17:18:02+00:00",
  "verbonden": true,
  "niet_verbonden_sinds": null,
  "stand": "orders",
@@ -13,10 +13,8 @@
   "balance": 4944.78,
   "equity": 4957.67
  },
- "laatste_scan": "2026-12-02 18:15:15.609661",
- "open_trades": [
-  "T1-EUR-2612011730-1"
- ],
+ "laatste_scan": "2026-12-02 19:15:12.403094",
+ "open_trades": [],
  "open_orders": [
   "ZONE-GBP-2611271515-1",
   "ZONE-GBP-2611271715-1"

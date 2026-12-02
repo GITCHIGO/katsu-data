@@ -3156,7 +3156,7 @@
    "pips": null,
    "parked": false,
    "close_why": null,
-   "checked_bar": "2026-12-02 18:00:00",
+   "checked_bar": "2026-12-02 19:00:00",
    "history": [
     [
      "2026-11-27 15:15:16.482332",
@@ -3241,7 +3241,7 @@
    "pips": null,
    "parked": false,
    "close_why": null,
-   "checked_bar": "2026-12-02 18:00:00",
+   "checked_bar": "2026-12-02 19:00:00",
    "history": [
     [
      "2026-11-27 17:15:13.111678",
@@ -3535,25 +3535,25 @@
     "kosten": "<0,1R",
     "nfp_dag": "nee"
    },
-   "state": "gevuld",
-   "reason": "limiet 1.0873 · SL 1.08932 · TP 1.08326 · 0.1 lot · geldig tot 480 M15-candles",
+   "state": "gesloten",
+   "reason": "gesloten (TP) op 1.08321 · +1.99R · +40.8 pips · +37.12",
    "ticket": 2136743347,
    "position": 2136743347,
    "sl": 1.08932,
    "tp": 1.08323,
    "fill_px": 1.08729,
    "fill_time": "2026-12-01 17:35:11",
-   "exit_px": null,
-   "exit_time": null,
-   "exit_reason": null,
+   "exit_px": 1.08321,
+   "exit_time": "2026-12-02 18:55:49",
+   "exit_reason": "TP",
    "risk_px": 0.0020299999999999763,
    "risk_money": 18.64,
-   "profit": null,
-   "commission": null,
-   "swap": null,
-   "net": null,
-   "r_net": null,
-   "pips": null,
+   "profit": 37.67,
+   "commission": -0.66,
+   "swap": 0.11,
+   "net": 37.120000000000005,
+   "r_net": 1.9914163090128758,
+   "pips": 40.800000000000836,
    "parked": false,
    "close_why": null,
    "checked_bar": null,
@@ -3567,10 +3567,15 @@
      "2026-12-01 17:35:21.813953",
      "gevuld",
      "T1 · EURUSD · SHORT: gevuld op 1.08729 · SL 1.08932 · TP 1.08323"
+    ],
+    [
+     "2026-12-02 18:55:51.918876",
+     "gesloten",
+     "T1 · EURUSD · SHORT: gesloten (TP) op 1.08321 · +1.99R · +40.8 pips · +37.12"
     ]
    ]
   }
  ],
  "paused": false,
- "last_scan": "2026-12-02 18:15:00"
+ "last_scan": "2026-12-02 19:15:00"
 }

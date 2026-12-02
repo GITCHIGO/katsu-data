@@ -731,6 +731,23 @@
    "magic": 710101,
    "commentaar": "T1-EUR-2612011730-1",
    "reden": 3
+  },
+  {
+   "ticket": 1721394738,
+   "order": 2140260448,
+   "positie": 2136743347,
+   "tijd": "2026-12-02 18:55:49",
+   "symbool": "EURUSD",
+   "type": 0,
+   "entry": 1,
+   "volume": 0.1,
+   "prijs": 1.08321,
+   "winst": 37.67,
+   "commissie": -0.33,
+   "swap": 0.11,
+   "magic": 710101,
+   "commentaar": "[tp 1.08323]",
+   "reden": 5
   }
  ]
 }

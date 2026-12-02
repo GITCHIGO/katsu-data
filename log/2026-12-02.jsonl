@@ -78,3 +78,7 @@
 {"time": "2026-12-02 18:55:51.918876", "kind": "gesloten", "text": "T1 · EURUSD · SHORT: gesloten (TP) op 1.08321 · +1.99R · +40.8 pips · +37.12", "order": "T1-EUR-2612011730-1", "discord": true}
 {"time": "2026-12-02 19:00:12.012910", "kind": "scan", "text": "scan tot 02-12 19:00 · 0 nieuw, 0 gemist · 19.0s"}
 {"time": "2026-12-02 19:15:12.403094", "kind": "scan", "text": "scan tot 02-12 19:15 · 0 nieuw, 0 gemist · 19.3s"}
+{"time": "2026-12-02 19:30:12.554752", "kind": "scan", "text": "scan tot 02-12 19:30 · 0 nieuw, 0 gemist · 17.2s"}
+{"time": "2026-12-02 19:45:11.193410", "kind": "scan", "text": "scan tot 02-12 19:45 · 0 nieuw, 0 gemist · 18.5s"}
+{"time": "2026-12-02 20:00:11.073534", "kind": "scan", "text": "scan tot 02-12 20:00 · 0 nieuw, 0 gemist · 22.0s"}
+{"time": "2026-12-02 20:15:14.500098", "kind": "scan", "text": "scan tot 02-12 20:15 · 0 nieuw, 0 gemist · 16.3s"}

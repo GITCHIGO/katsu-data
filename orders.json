@@ -3156,7 +3156,7 @@
    "pips": null,
    "parked": false,
    "close_why": null,
-   "checked_bar": "2026-12-03 14:00:00",
+   "checked_bar": "2026-12-03 15:00:00",
    "history": [
     [
      "2026-11-27 15:15:16.482332",
@@ -3241,7 +3241,7 @@
    "pips": null,
    "parked": false,
    "close_why": null,
-   "checked_bar": "2026-12-03 14:00:00",
+   "checked_bar": "2026-12-03 15:00:00",
    "history": [
     [
      "2026-11-27 17:15:13.111678",
@@ -3657,5 +3657,5 @@
   }
  ],
  "paused": false,
- "last_scan": "2026-12-03 14:15:00"
+ "last_scan": "2026-12-03 15:15:00"
 }

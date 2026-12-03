@@ -1,6 +1,6 @@
 {
- "tijd_server": "2026-12-03 23:17:58.625911",
- "tijd_utc": "2026-12-03T21:17:58+00:00",
+ "tijd_server": "2026-12-04 00:18:03.019453",
+ "tijd_utc": "2026-12-03T22:18:03+00:00",
  "verbonden": true,
  "niet_verbonden_sinds": null,
  "stand": "orders",
@@ -10,10 +10,10 @@
   "server": "ICMarketsSC-Demo",
   "demo": true,
   "currency": "EUR",
-  "balance": 4982.23,
-  "equity": 4982.23
+  "balance": 4904.53,
+  "equity": 4904.53
  },
- "laatste_scan": "2026-12-03 23:15:12.407809",
+ "laatste_scan": "2026-12-04 00:15:19.920161",
  "open_trades": [],
  "open_orders": [
   "ZONE-GBP-2611271515-1",

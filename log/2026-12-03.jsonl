@@ -78,3 +78,7 @@
 {"time": "2026-12-03 16:52:18.658180", "kind": "geblokkeerd", "text": "T1 · GBPUSD · SHORT: limiet geraakt terwijl een andere trade van deze setup liep (backtest: overgeslagen)", "order": "T1-GBP-2612031545-1", "discord": true}
 {"time": "2026-12-03 17:00:18.883319", "kind": "scan", "text": "scan tot 03-12 17:00 · 0 nieuw, 0 gemist · 34.2s"}
 {"time": "2026-12-03 17:15:15.141902", "kind": "scan", "text": "scan tot 03-12 17:15 · 0 nieuw, 0 gemist · 25.5s"}
+{"time": "2026-12-03 17:30:12.315087", "kind": "scan", "text": "scan tot 03-12 17:30 · 0 nieuw, 0 gemist · 25.6s"}
+{"time": "2026-12-03 17:45:19.633967", "kind": "scan", "text": "scan tot 03-12 17:45 · 0 nieuw, 0 gemist · 21.2s"}
+{"time": "2026-12-03 18:00:12.467120", "kind": "scan", "text": "scan tot 03-12 18:00 · 0 nieuw, 0 gemist · 22.7s"}
+{"time": "2026-12-03 18:15:16.604113", "kind": "scan", "text": "scan tot 03-12 18:15 · 0 nieuw, 0 gemist · 18.6s"}

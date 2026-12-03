@@ -64,3 +64,8 @@
 {"time": "2026-12-03 14:45:13.713854", "kind": "scan", "text": "scan tot 03-12 14:45 · 0 nieuw, 0 gemist · 20.3s"}
 {"time": "2026-12-03 15:00:10.438378", "kind": "scan", "text": "scan tot 03-12 15:00 · 0 nieuw, 0 gemist · 31.7s"}
 {"time": "2026-12-03 15:15:13.862828", "kind": "scan", "text": "scan tot 03-12 15:15 · 0 nieuw, 0 gemist · 26.5s"}
+{"time": "2026-12-03 15:30:12.115247", "kind": "scan", "text": "scan tot 03-12 15:30 · 0 nieuw, 0 gemist · 27.0s"}
+{"time": "2026-12-03 15:45:10.630403", "kind": "scan", "text": "scan tot 03-12 15:45 · 1 nieuw, 0 gemist · 24.8s"}
+{"time": "2026-12-03 15:45:10.630403", "kind": "geplaatst", "text": "T1 · GBPUSD · SHORT: limiet 1.29768 · SL 1.29894 · TP 1.29526 · 0.1 lot · geldig tot 480 M15-candles", "order": "T1-GBP-2612031545-1", "discord": true}
+{"time": "2026-12-03 16:00:16.943359", "kind": "scan", "text": "scan tot 03-12 16:00 · 0 nieuw, 0 gemist · 29.4s"}
+{"time": "2026-12-03 16:15:13.487967", "kind": "scan", "text": "scan tot 03-12 16:15 · 0 nieuw, 0 gemist · 21.6s"}

@@ -3156,7 +3156,7 @@
    "pips": null,
    "parked": false,
    "close_why": null,
-   "checked_bar": "2026-12-03 16:00:00",
+   "checked_bar": "2026-12-03 17:00:00",
    "history": [
     [
      "2026-11-27 15:15:16.482332",
@@ -3241,7 +3241,7 @@
    "pips": null,
    "parked": false,
    "close_why": null,
-   "checked_bar": "2026-12-03 16:00:00",
+   "checked_bar": "2026-12-03 17:00:00",
    "history": [
     [
      "2026-11-27 17:15:13.111678",
@@ -3695,9 +3695,9 @@
     "kosten": "0,1–0,2R",
     "nfp_dag": "nee"
    },
-   "state": "geplaatst",
-   "reason": "limiet 1.29768 · SL 1.29894 · TP 1.29526 · 0.1 lot · geldig tot 480 M15-candles",
-   "ticket": 2143493196,
+   "state": "geblokkeerd",
+   "reason": "limiet geraakt terwijl een andere trade van deze setup liep (backtest: overgeslagen)",
+   "ticket": null,
    "position": null,
    "sl": 1.29894,
    "tp": 1.29526,
@@ -3714,18 +3714,108 @@
    "net": null,
    "r_net": null,
    "pips": null,
-   "parked": false,
+   "parked": true,
    "close_why": null,
-   "checked_bar": "2026-12-03 16:00:00",
+   "checked_bar": "2026-12-03 16:30:00",
    "history": [
     [
      "2026-12-03 15:45:10.630403",
      "geplaatst",
      "T1 · GBPUSD · SHORT: limiet 1.29768 · SL 1.29894 · TP 1.29526 · 0.1 lot · geldig tot 480 M15-candles"
+    ],
+    [
+     "2026-12-03 16:30:16.579698",
+     "wacht",
+     "T1 · GBPUSD · SHORT: geparkeerd: er loopt nu een trade van deze setup op dit pair"
+    ],
+    [
+     "2026-12-03 16:52:18.658180",
+     "geblokkeerd",
+     "T1 · GBPUSD · SHORT: limiet geraakt terwijl een andere trade van deze setup liep (backtest: overgeslagen)"
+    ]
+   ]
+  },
+  {
+   "id": "T1-GBP-2612031630-1",
+   "key": "Test #1 (FVG)|GBPUSD|2026-12-03 16:30|SHORT|1.296844",
+   "setup": "Test #1 (FVG)",
+   "market": "GBPUSD",
+   "direction": "SHORT",
+   "kind": "limit",
+   "t_sig": "2026-12-03 16:30:00",
+   "anchor": 1.29755,
+   "atr": 0.000848571428571389,
+   "limit": 1.29684382,
+   "tp_plan": 1.29526,
+   "cancel": 1.295261745714286,
+   "max_rr": 2.0,
+   "valid_until": null,
+   "valid_bars": 480,
+   "close_eod": false,
+   "tp_mode": "vast",
+   "leg_high": null,
+   "lot": 0.1,
+   "magic": 710101,
+   "features": {
+    "soort": "FVG",
+    "richting": "short",
+    "sweep_dag": "nee",
+    "fvg_nummer": "derde+",
+    "trend_m15": "tegen",
+    "trend_h1": "neutraal",
+    "trend_h4": "mee",
+    "trend_d1": "mee",
+    "sessie": "overlap",
+    "weekdag": "do",
+    "volatiliteit": "hoog",
+    "amd_variant": "n.v.t.",
+    "zone_tf": "n.v.t.",
+    "zone_entry": "n.v.t.",
+    "sweep_azie": "nee",
+    "kosten": ">0,2R",
+    "nfp_dag": "nee"
+   },
+   "state": "gesloten",
+   "reason": "gesloten (SL) op 1.2977 · -1.16R · -7.5 pips · -7.59",
+   "ticket": 2143681429,
+   "position": 2143681429,
+   "sl": 1.29766,
+   "tp": 1.29553,
+   "fill_px": 1.29695,
+   "fill_time": "2026-12-03 16:30:41",
+   "exit_px": 1.2977,
+   "exit_time": "2026-12-03 16:52:16",
+   "exit_reason": "SL",
+   "risk_px": 0.0007099999999999884,
+   "risk_money": 6.57,
+   "profit": -6.93,
+   "commission": -0.66,
+   "swap": 0.0,
+   "net": -7.59,
+   "r_net": -1.1552511415525113,
+   "pips": -7.500000000000284,
+   "parked": false,
+   "close_why": null,
+   "checked_bar": null,
+   "history": [
+    [
+     "2026-12-03 16:30:16.579698",
+     "geplaatst",
+     "T1 · GBPUSD · SHORT: marktorder verstuurd · 0.1 lot · SL 1.29766 · TP 1.2955"
+    ],
+    [
+     "2026-12-03 16:30:16.579698",
+     "gevuld",
+     "T1 · GBPUSD · SHORT: gevuld op 1.29695 · SL 1.29766 · TP 1.29553"
+    ],
+    [
+     "2026-12-03 16:52:18.658180",
+     "gesloten",
+     "T1 · GBPUSD · SHORT: gesloten (SL) op 1.2977 · -1.16R · -7.5 pips · -7.59"
     ]
    ]
   }
  ],
  "paused": false,
- "last_scan": "2026-12-03 16:15:00"
+ "last_scan": "2026-12-03 17:15:00"
 }

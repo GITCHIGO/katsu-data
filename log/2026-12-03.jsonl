@@ -41,3 +41,9 @@
 {"time": "2026-12-03 09:45:18.070280", "kind": "scan", "text": "scan tot 03-12 09:45 · 0 nieuw, 0 gemist · 18.0s"}
 {"time": "2026-12-03 10:00:17.366908", "kind": "scan", "text": "scan tot 03-12 10:00 · 0 nieuw, 0 gemist · 24.5s"}
 {"time": "2026-12-03 10:15:13.226555", "kind": "scan", "text": "scan tot 03-12 10:15 · 0 nieuw, 0 gemist · 20.4s"}
+{"time": "2026-12-03 10:30:15.245355", "kind": "scan", "text": "scan tot 03-12 10:30 · 0 nieuw, 0 gemist · 18.2s"}
+{"time": "2026-12-03 10:45:14.932668", "kind": "scan", "text": "scan tot 03-12 10:45 · 0 nieuw, 0 gemist · 20.6s"}
+{"time": "2026-12-03 11:00:17.041446", "kind": "scan", "text": "scan tot 03-12 11:00 · 1 nieuw, 0 gemist · 25.7s"}
+{"time": "2026-12-03 11:00:17.041446", "kind": "geplaatst", "text": "AMD · XAUUSD · SHORT: marktorder verstuurd · 0.02 lot · SL 3691.83 · TP 3637.84", "order": "AMD-XAU-2612031100-1", "discord": false}
+{"time": "2026-12-03 11:00:17.041446", "kind": "gevuld", "text": "AMD · XAUUSD · SHORT: gevuld op 3654.8 · SL 3691.83 · TP 3637.84", "order": "AMD-XAU-2612031100-1", "discord": true}
+{"time": "2026-12-03 11:15:14.989356", "kind": "scan", "text": "scan tot 03-12 11:15 · 0 nieuw, 0 gemist · 19.8s"}

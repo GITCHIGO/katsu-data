@@ -1,9 +1,9 @@
 {
  "start": "2026-10-21 08:30:00",
  "signalen": {
-  "backtest": 46,
-  "live": 46,
-  "gelijk": 46,
+  "backtest": 47,
+  "live": 47,
+  "gelijk": 47,
   "pct": 1.0,
   "alleen_backtest": [],
   "alleen_live": []
@@ -416,9 +416,26 @@
    "commissie": -0.66,
    "swap": 0.11,
    "status": "gelijk"
+  },
+  {
+   "key": "AMD-extra (#386)|XAUUSD|2026-12-03 11:00|SHORT|mkt",
+   "setup": "AMD",
+   "markt": "XAUUSD",
+   "t_sig": "2026-12-03 11:00",
+   "richting": "SHORT",
+   "bt_fill": 3652.33,
+   "bt_uit": "MAX_DUUR",
+   "bt_R": -0.16708860759493624,
+   "live_fill": 3654.8,
+   "live_uit": "loopt",
+   "live_R": null,
+   "slippage_pips": -24.700000000002547,
+   "commissie": null,
+   "swap": null,
+   "status": "verschil: één loopt nog"
   }
  ],
- "overeenkomst": 0.9130434782608695,
- "n_trades": 23,
+ "overeenkomst": 0.875,
+ "n_trades": 24,
  "n_gelijk": 21
 }

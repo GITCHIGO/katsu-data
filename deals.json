@@ -816,6 +816,40 @@
    "magic": 710101,
    "commentaar": "[sl 1.29766]",
    "reden": 4
+  },
+  {
+   "ticket": 1726070236,
+   "order": 2146221190,
+   "positie": 2146221190,
+   "tijd": "2026-12-04 10:30:39",
+   "symbool": "EURUSD",
+   "type": 0,
+   "entry": 0,
+   "volume": 0.1,
+   "prijs": 1.08147,
+   "winst": 0.0,
+   "commissie": -0.33,
+   "swap": 0.0,
+   "magic": 710102,
+   "commentaar": "AMD-EUR-2612041030-1",
+   "reden": 3
+  },
+  {
+   "ticket": 1726280468,
+   "order": 2146487922,
+   "positie": 2146221190,
+   "tijd": "2026-12-04 12:34:49",
+   "symbool": "EURUSD",
+   "type": 1,
+   "entry": 1,
+   "volume": 0.1,
+   "prijs": 1.07973,
+   "winst": -16.12,
+   "commissie": -0.33,
+   "swap": 0.0,
+   "magic": 710102,
+   "commentaar": "[sl 1.07973]",
+   "reden": 4
   }
  ]
 }

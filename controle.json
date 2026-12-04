@@ -1,9 +1,9 @@
 {
  "start": "2026-10-21 08:30:00",
  "signalen": {
-  "backtest": 49,
-  "live": 49,
-  "gelijk": 49,
+  "backtest": 50,
+  "live": 50,
+  "gelijk": 50,
   "pct": 1.0,
   "alleen_backtest": [],
   "alleen_live": []
@@ -467,9 +467,26 @@
    "commissie": -0.66,
    "swap": 0.0,
    "status": "gelijk"
+  },
+  {
+   "key": "AMD-extra (#386)|EURUSD|2026-12-04 10:30|LONG|mkt",
+   "setup": "AMD",
+   "markt": "EURUSD",
+   "t_sig": "2026-12-04 10:30",
+   "richting": "LONG",
+   "bt_fill": null,
+   "bt_uit": null,
+   "bt_R": null,
+   "live_fill": 1.08147,
+   "live_uit": "loopt",
+   "live_R": null,
+   "slippage_pips": null,
+   "commissie": null,
+   "swap": null,
+   "status": "alleen live"
   }
  ],
- "overeenkomst": 0.8846153846153846,
- "n_trades": 26,
+ "overeenkomst": 0.8518518518518519,
+ "n_trades": 27,
  "n_gelijk": 23
 }

@@ -3156,7 +3156,7 @@
    "pips": null,
    "parked": false,
    "close_why": null,
-   "checked_bar": "2026-12-04 10:00:00",
+   "checked_bar": "2026-12-04 11:00:00",
    "history": [
     [
      "2026-11-27 15:15:16.482332",
@@ -3241,7 +3241,7 @@
    "pips": null,
    "parked": false,
    "close_why": null,
-   "checked_bar": "2026-12-04 10:00:00",
+   "checked_bar": "2026-12-04 11:00:00",
    "history": [
     [
      "2026-11-27 17:15:13.111678",
@@ -3814,8 +3814,83 @@
      "T1 · GBPUSD · SHORT: gesloten (SL) op 1.2977 · -1.16R · -7.5 pips · -7.59"
     ]
    ]
+  },
+  {
+   "id": "AMD-EUR-2612041030-1",
+   "key": "AMD-extra (#386)|EURUSD|2026-12-04 10:30|LONG|mkt",
+   "setup": "AMD-extra (#386)",
+   "market": "EURUSD",
+   "direction": "LONG",
+   "kind": "market",
+   "t_sig": "2026-12-04 10:30:00",
+   "anchor": 1.0798,
+   "atr": 0.0005657142857142963,
+   "limit": null,
+   "tp_plan": 1.08174,
+   "cancel": null,
+   "max_rr": null,
+   "valid_until": null,
+   "valid_bars": null,
+   "close_eod": true,
+   "tp_mode": "vast",
+   "leg_high": null,
+   "lot": 0.1,
+   "magic": 710102,
+   "features": {
+    "soort": "AMD",
+    "richting": "long",
+    "sweep_dag": "ja",
+    "fvg_nummer": "n.v.t.",
+    "trend_m15": "tegen",
+    "trend_h1": "tegen",
+    "trend_h4": "tegen",
+    "trend_d1": "neutraal",
+    "sessie": "Londen",
+    "weekdag": "vr",
+    "volatiliteit": "normaal",
+    "amd_variant": "C2-E1",
+    "zone_tf": "n.v.t.",
+    "zone_entry": "n.v.t.",
+    "sweep_azie": "ja",
+    "kosten": "<0,1R",
+    "nfp_dag": "ja"
+   },
+   "state": "gevuld",
+   "reason": "marktorder verstuurd · 0.1 lot · SL 1.07973 · TP 1.08174",
+   "ticket": 2146221190,
+   "position": 2146221190,
+   "sl": 1.07973,
+   "tp": 1.08174,
+   "fill_px": 1.08147,
+   "fill_time": "2026-12-04 10:30:39",
+   "exit_px": null,
+   "exit_time": null,
+   "exit_reason": null,
+   "risk_px": 0.0017399999999998528,
+   "risk_money": 16.12,
+   "profit": null,
+   "commission": null,
+   "swap": null,
+   "net": null,
+   "r_net": null,
+   "pips": null,
+   "parked": false,
+   "close_why": null,
+   "checked_bar": null,
+   "history": [
+    [
+     "2026-12-04 10:30:16.550001",
+     "geplaatst",
+     "AMD · EURUSD · LONG: marktorder verstuurd · 0.1 lot · SL 1.07973 · TP 1.08174"
+    ],
+    [
+     "2026-12-04 10:30:16.550001",
+     "gevuld",
+     "AMD · EURUSD · LONG: gevuld op 1.08147 · SL 1.07973 · TP 1.08174"
+    ]
+   ]
   }
  ],
  "paused": false,
- "last_scan": "2026-12-04 10:15:00"
+ "last_scan": "2026-12-04 11:15:00"
 }

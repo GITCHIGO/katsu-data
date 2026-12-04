@@ -41,3 +41,9 @@
 {"time": "2026-12-04 09:45:13.166598", "kind": "scan", "text": "scan tot 04-12 09:45 · 0 nieuw, 0 gemist · 16.6s"}
 {"time": "2026-12-04 10:00:11.240995", "kind": "scan", "text": "scan tot 04-12 10:00 · 0 nieuw, 0 gemist · 22.9s"}
 {"time": "2026-12-04 10:15:15.574571", "kind": "scan", "text": "scan tot 04-12 10:15 · 0 nieuw, 0 gemist · 19.5s"}
+{"time": "2026-12-04 10:30:16.550001", "kind": "scan", "text": "scan tot 04-12 10:30 · 1 nieuw, 0 gemist · 23.0s"}
+{"time": "2026-12-04 10:30:16.550001", "kind": "geplaatst", "text": "AMD · EURUSD · LONG: marktorder verstuurd · 0.1 lot · SL 1.07973 · TP 1.08174", "order": "AMD-EUR-2612041030-1", "discord": false}
+{"time": "2026-12-04 10:30:16.550001", "kind": "gevuld", "text": "AMD · EURUSD · LONG: gevuld op 1.08147 · SL 1.07973 · TP 1.08174", "order": "AMD-EUR-2612041030-1", "discord": true}
+{"time": "2026-12-04 10:45:11.181884", "kind": "scan", "text": "scan tot 04-12 10:45 · 0 nieuw, 0 gemist · 19.4s"}
+{"time": "2026-12-04 11:00:12.042266", "kind": "scan", "text": "scan tot 04-12 11:00 · 0 nieuw, 0 gemist · 25.1s"}
+{"time": "2026-12-04 11:15:18.564295", "kind": "scan", "text": "scan tot 04-12 11:15 · 0 nieuw, 0 gemist · 20.6s"}

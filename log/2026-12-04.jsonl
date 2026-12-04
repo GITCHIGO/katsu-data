@@ -60,3 +60,8 @@
 {"time": "2026-12-04 13:45:15.644341", "kind": "scan", "text": "scan tot 04-12 13:45 · 0 nieuw, 0 gemist · 17.2s"}
 {"time": "2026-12-04 14:00:14.252806", "kind": "scan", "text": "scan tot 04-12 14:00 · 0 nieuw, 0 gemist · 21.8s"}
 {"time": "2026-12-04 14:15:17.468611", "kind": "scan", "text": "scan tot 04-12 14:15 · 0 nieuw, 0 gemist · 19.0s"}
+{"time": "2026-12-04 14:30:18.940903", "kind": "scan", "text": "scan tot 04-12 14:30 · 0 nieuw, 0 gemist · 18.0s"}
+{"time": "2026-12-04 14:45:18.332832", "kind": "scan", "text": "scan tot 04-12 14:45 · 0 nieuw, 0 gemist · 18.3s"}
+{"time": "2026-12-04 15:00:18.149659", "kind": "scan", "text": "scan tot 04-12 15:00 · 0 nieuw, 0 gemist · 27.0s"}
+{"time": "2026-12-04 15:15:06.579957", "kind": "geannuleerd", "text": "ZONE · GBPUSD · SHORT: verlopen (geen vulling binnen de geldigheid)", "order": "ZONE-GBP-2611271515-1", "discord": true}
+{"time": "2026-12-04 15:15:16.581086", "kind": "scan", "text": "scan tot 04-12 15:15 · 0 nieuw, 0 gemist · 19.7s"}

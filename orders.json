@@ -3156,7 +3156,7 @@
    "pips": null,
    "parked": false,
    "close_why": null,
-   "checked_bar": "2026-12-04 12:00:00",
+   "checked_bar": "2026-12-04 13:00:00",
    "history": [
     [
      "2026-11-27 15:15:16.482332",
@@ -3241,7 +3241,7 @@
    "pips": null,
    "parked": false,
    "close_why": null,
-   "checked_bar": "2026-12-04 12:00:00",
+   "checked_bar": "2026-12-04 13:00:00",
    "history": [
     [
      "2026-11-27 17:15:13.111678",
@@ -3855,25 +3855,25 @@
     "kosten": "<0,1R",
     "nfp_dag": "ja"
    },
-   "state": "gevuld",
-   "reason": "marktorder verstuurd · 0.1 lot · SL 1.07973 · TP 1.08174",
+   "state": "gesloten",
+   "reason": "gesloten (SL) op 1.07973 · -1.04R · -17.4 pips · -16.78",
    "ticket": 2146221190,
    "position": 2146221190,
    "sl": 1.07973,
    "tp": 1.08174,
    "fill_px": 1.08147,
    "fill_time": "2026-12-04 10:30:39",
-   "exit_px": null,
-   "exit_time": null,
-   "exit_reason": null,
+   "exit_px": 1.07973,
+   "exit_time": "2026-12-04 12:34:49",
+   "exit_reason": "SL",
    "risk_px": 0.0017399999999998528,
    "risk_money": 16.12,
-   "profit": null,
-   "commission": null,
-   "swap": null,
-   "net": null,
-   "r_net": null,
-   "pips": null,
+   "profit": -16.12,
+   "commission": -0.66,
+   "swap": 0.0,
+   "net": -16.78,
+   "r_net": -1.0409429280397022,
+   "pips": -17.399999999998528,
    "parked": false,
    "close_why": null,
    "checked_bar": null,
@@ -3887,10 +3887,15 @@
      "2026-12-04 10:30:16.550001",
      "gevuld",
      "AMD · EURUSD · LONG: gevuld op 1.08147 · SL 1.07973 · TP 1.08174"
+    ],
+    [
+     "2026-12-04 12:34:57.306859",
+     "gesloten",
+     "AMD · EURUSD · LONG: gesloten (SL) op 1.07973 · -1.04R · -17.4 pips · -16.78"
     ]
    ]
   }
  ],
  "paused": false,
- "last_scan": "2026-12-04 12:15:00"
+ "last_scan": "2026-12-04 13:15:00"
 }

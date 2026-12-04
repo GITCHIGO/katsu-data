@@ -475,18 +475,18 @@
    "t_sig": "2026-12-04 10:30",
    "richting": "LONG",
    "bt_fill": 1.08144,
-   "bt_uit": "MAX_DUUR",
-   "bt_R": -0.8713450292397762,
+   "bt_uit": "SL",
+   "bt_R": -1.0643274853801066,
    "live_fill": 1.08147,
-   "live_uit": "loopt",
-   "live_R": null,
+   "live_uit": "SL",
+   "live_R": -1.0409429280397022,
    "slippage_pips": 0.2999999999997449,
-   "commissie": null,
-   "swap": null,
-   "status": "verschil: één loopt nog"
+   "commissie": -0.66,
+   "swap": 0.0,
+   "status": "gelijk"
   }
  ],
- "overeenkomst": 0.8518518518518519,
+ "overeenkomst": 0.8888888888888888,
  "n_trades": 27,
- "n_gelijk": 23
+ "n_gelijk": 24
 }

@@ -474,16 +474,16 @@
    "markt": "EURUSD",
    "t_sig": "2026-12-04 10:30",
    "richting": "LONG",
-   "bt_fill": null,
-   "bt_uit": null,
-   "bt_R": null,
+   "bt_fill": 1.08144,
+   "bt_uit": "MAX_DUUR",
+   "bt_R": -0.8713450292397762,
    "live_fill": 1.08147,
    "live_uit": "loopt",
    "live_R": null,
-   "slippage_pips": null,
+   "slippage_pips": 0.2999999999997449,
    "commissie": null,
    "swap": null,
-   "status": "alleen live"
+   "status": "verschil: één loopt nog"
   }
  ],
  "overeenkomst": 0.8518518518518519,

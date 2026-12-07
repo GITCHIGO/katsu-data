@@ -65,3 +65,8 @@
 {"time": "2026-12-07 15:45:14.147985", "kind": "scan", "text": "scan tot 07-12 15:45 · 0 nieuw, 0 gemist · 15.2s"}
 {"time": "2026-12-07 16:00:10.835887", "kind": "scan", "text": "scan tot 07-12 16:00 · 0 nieuw, 0 gemist · 23.1s"}
 {"time": "2026-12-07 16:15:15.494410", "kind": "scan", "text": "scan tot 07-12 16:15 · 0 nieuw, 0 gemist · 16.6s"}
+{"time": "2026-12-07 16:30:13.605165", "kind": "scan", "text": "scan tot 07-12 16:30 · 0 nieuw, 0 gemist · 18.7s"}
+{"time": "2026-12-07 16:45:15.091180", "kind": "scan", "text": "scan tot 07-12 16:45 · 0 nieuw, 0 gemist · 16.9s"}
+{"time": "2026-12-07 17:00:13.447105", "kind": "scan", "text": "scan tot 07-12 17:00 · 1 nieuw, 0 gemist · 24.8s"}
+{"time": "2026-12-07 17:00:13.447105", "kind": "geplaatst", "text": "T1 · XAUUSD · LONG: limiet 3765.59 · SL 3750.29 · TP 3796.18 · 0.02 lot · geldig tot 480 M15-candles", "order": "T1-XAU-2612071700-1", "discord": true}
+{"time": "2026-12-07 17:15:10.842016", "kind": "scan", "text": "scan tot 07-12 17:15 · 0 nieuw, 0 gemist · 23.4s"}

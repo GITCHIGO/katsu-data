@@ -8,6 +8,10 @@
   {
    "tijd": "2026-11-28T06:12:06+00:00",
    "tekst": "🚨 **Dringend:** KATSU staat stil sinds vrijdagnacht 27-11 (laatste hartslag 00:18 Belgische tijd, laatste scan 01:15 servertijd). De VPS zelf leeft nog. De markt is dicht tot zondagavond, dus nu geen schade, maar start KATSU op de VPS opnieuw vóór zondag ±23:00 en kijk of status.json daarna weer bijwerkt. De 3 open Zone-limieten op GBPUSD staan wel bij de broker met SL/TP."
+  },
+  {
+   "tijd": "2026-12-07T18:11:06+00:00",
+   "tekst": "LET OP: de controle backtest ↔ MT5 staat op **89% (25 van 28 trades gelijk)**, net onder de grens van 90% uit werkregel 5 (\"onder 90%: niets verder bouwen\").\n\n- KATSU zelf draait goed: verbonden, status vers (17:18 UTC), geen fouten vandaag. Vandaag 1 trade: T1 XAUUSD LONG, limiet 3765.59, gevuld op 3765.76 (1,7 pip slechter dan de backtest), loopt nog.\n- De 3 verschillen: (1) EURUSD 04-11 03:45 **alleen live** (+0,67R), (2) EURUSD 04-11 05:00 **alleen backtest** (−1,05R) — samen lijkt dat één signaal dat live en backtest op een ander moment namen; (3) **nieuw:** GBPUSD 03-12 15:45 SHORT **alleen backtest** (backtest: TP, +1,80R) — live heeft deze order niet geplaatst of niet gevuld gekregen.\n- Voorstel: laat in een chat met Claude uitzoeken waarom de GBPUSD-order van 03-12 live ontbrak (niet geplaatst, verlopen, of limiet net niet geraakt?). Tot dan geen nieuwe bouwstappen. Ik pas zelf niets aan."
   }
  ]
 }

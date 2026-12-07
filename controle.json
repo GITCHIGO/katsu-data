@@ -1,9 +1,9 @@
 {
  "start": "2026-10-21 08:30:00",
  "signalen": {
-  "backtest": 50,
-  "live": 50,
-  "gelijk": 50,
+  "backtest": 51,
+  "live": 51,
+  "gelijk": 51,
   "pct": 1.0,
   "alleen_backtest": [],
   "alleen_live": []

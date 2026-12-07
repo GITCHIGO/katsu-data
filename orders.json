@@ -3945,19 +3945,19 @@
     "kosten": "<0,1R",
     "nfp_dag": "nee"
    },
-   "state": "geplaatst",
+   "state": "gevuld",
    "reason": "limiet 3765.59 · SL 3750.29 · TP 3796.18 · 0.02 lot · geldig tot 480 M15-candles",
    "ticket": 2152833943,
-   "position": null,
+   "position": 2152833943,
    "sl": 3750.29,
-   "tp": 3796.18,
-   "fill_px": null,
-   "fill_time": null,
+   "tp": 3796.7,
+   "fill_px": 3765.76,
+   "fill_time": "2026-12-07 17:43:13",
    "exit_px": null,
    "exit_time": null,
    "exit_reason": null,
-   "risk_px": null,
-   "risk_money": null,
+   "risk_px": 15.470000000000255,
+   "risk_money": 28.47,
    "profit": null,
    "commission": null,
    "swap": null,
@@ -3966,16 +3966,21 @@
    "pips": null,
    "parked": false,
    "close_why": null,
-   "checked_bar": "2026-12-07 17:00:00",
+   "checked_bar": "2026-12-07 17:15:00",
    "history": [
     [
      "2026-12-07 17:00:13.447105",
      "geplaatst",
      "T1 · XAUUSD · LONG: limiet 3765.59 · SL 3750.29 · TP 3796.18 · 0.02 lot · geldig tot 480 M15-candles"
+    ],
+    [
+     "2026-12-07 17:43:15.668005",
+     "gevuld",
+     "T1 · XAUUSD · LONG: gevuld op 3765.76 · SL 3750.29 · TP 3796.7"
     ]
    ]
   }
  ],
  "paused": false,
- "last_scan": "2026-12-07 17:15:00"
+ "last_scan": "2026-12-07 18:15:00"
 }

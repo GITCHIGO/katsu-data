@@ -79,3 +79,8 @@
 {"time": "2026-12-07 18:45:13.094463", "kind": "scan", "text": "scan tot 07-12 18:45 · 0 nieuw, 0 gemist · 17.8s"}
 {"time": "2026-12-07 19:00:10.766737", "kind": "scan", "text": "scan tot 07-12 19:00 · 0 nieuw, 0 gemist · 21.0s"}
 {"time": "2026-12-07 19:15:13.442473", "kind": "scan", "text": "scan tot 07-12 19:15 · 0 nieuw, 0 gemist · 15.1s"}
+{"time": "2026-12-07 19:28:50.511467", "kind": "gesloten", "text": "T1 · XAUUSD · LONG: gesloten (SL) op 3750.61 · -0.98R · -151.5 pips · -28.03", "order": "T1-XAU-2612071700-1", "discord": true}
+{"time": "2026-12-07 19:30:10.669527", "kind": "scan", "text": "scan tot 07-12 19:30 · 0 nieuw, 0 gemist · 16.1s"}
+{"time": "2026-12-07 19:45:18.172649", "kind": "scan", "text": "scan tot 07-12 19:45 · 0 nieuw, 0 gemist · 12.7s"}
+{"time": "2026-12-07 20:00:17.818593", "kind": "scan", "text": "scan tot 07-12 20:00 · 0 nieuw, 0 gemist · 17.5s"}
+{"time": "2026-12-07 20:15:16.626318", "kind": "scan", "text": "scan tot 07-12 20:15 · 0 nieuw, 0 gemist · 12.8s"}

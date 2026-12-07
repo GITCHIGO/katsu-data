@@ -492,15 +492,15 @@
    "t_sig": "2026-12-07 17:00",
    "richting": "LONG",
    "bt_fill": 3765.58732,
-   "bt_uit": "loopt",
-   "bt_R": null,
+   "bt_uit": "SL",
+   "bt_R": -1.021572406146959,
    "live_fill": 3765.76,
-   "live_uit": "loopt",
-   "live_R": null,
+   "live_uit": "SL",
+   "live_R": -0.9845451352300668,
    "slippage_pips": 1.7268000000012762,
-   "commissie": null,
-   "swap": null,
-   "status": "gelijk (loopt)"
+   "commissie": -0.14,
+   "swap": 0.0,
+   "status": "gelijk"
   }
  ],
  "overeenkomst": 0.8928571428571429,

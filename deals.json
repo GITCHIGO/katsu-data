@@ -850,6 +850,40 @@
    "magic": 710102,
    "commentaar": "[sl 1.07973]",
    "reden": 4
+  },
+  {
+   "ticket": 1731709809,
+   "order": 2152833943,
+   "positie": 2152833943,
+   "tijd": "2026-12-07 17:43:13",
+   "symbool": "XAUUSD",
+   "type": 0,
+   "entry": 0,
+   "volume": 0.02,
+   "prijs": 3765.76,
+   "winst": 0.0,
+   "commissie": -0.07,
+   "swap": 0.0,
+   "magic": 710101,
+   "commentaar": "T1-XAU-2612071700-1",
+   "reden": 3
+  },
+  {
+   "ticket": 1731937173,
+   "order": 2153260389,
+   "positie": 2152833943,
+   "tijd": "2026-12-07 19:28:45",
+   "symbool": "XAUUSD",
+   "type": 1,
+   "entry": 1,
+   "volume": 0.02,
+   "prijs": 3750.61,
+   "winst": -27.89,
+   "commissie": -0.07,
+   "swap": 0.0,
+   "magic": 710101,
+   "commentaar": "[sl 3750.29]",
+   "reden": 4
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
- "tijd_server": "2026-12-07 07:17:56.360257",
- "tijd_utc": "2026-12-07T05:17:56+00:00",
+ "tijd_server": "2026-12-07 08:18:00.483477",
+ "tijd_utc": "2026-12-07T06:18:00+00:00",
  "verbonden": true,
  "niet_verbonden_sinds": null,
  "stand": "orders",
@@ -13,7 +13,7 @@
   "balance": 4887.75,
   "equity": 4887.75
  },
- "laatste_scan": "2026-12-07 07:15:10.027299",
+ "laatste_scan": "2026-12-07 08:15:12.341979",
  "open_trades": [],
  "open_orders": [],
  "fouten": [

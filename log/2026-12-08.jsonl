@@ -89,3 +89,8 @@
 {"time": "2026-12-08 20:45:11.199213", "kind": "scan", "text": "scan tot 08-12 20:45 · 0 nieuw, 0 gemist · 15.4s"}
 {"time": "2026-12-08 21:00:18.095812", "kind": "scan", "text": "scan tot 08-12 21:00 · 0 nieuw, 0 gemist · 18.9s"}
 {"time": "2026-12-08 21:15:13.825567", "kind": "scan", "text": "scan tot 08-12 21:15 · 0 nieuw, 0 gemist · 14.5s"}
+{"time": "2026-12-08 21:30:19.661896", "kind": "scan", "text": "scan tot 08-12 21:30 · 0 nieuw, 0 gemist · 17.5s"}
+{"time": "2026-12-08 21:45:18.511617", "kind": "scan", "text": "scan tot 08-12 21:45 · 0 nieuw, 0 gemist · 16.3s"}
+{"time": "2026-12-08 22:00:16.175043", "kind": "scan", "text": "scan tot 08-12 22:00 · 0 nieuw, 0 gemist · 18.4s"}
+{"time": "2026-12-08 22:05:38.688069", "kind": "info", "text": "KATSU Live gestart · account 53090711 (demo, EUR) · stand loggen · lots {'EURUSD': 0.1, 'GBPUSD': 0.1, 'XAUUSD': 0.01}"}
+{"time": "2026-12-08 22:15:19.676098", "kind": "scan", "text": "scan tot 08-12 22:15 · 0 nieuw, 0 gemist · 46.0s"}

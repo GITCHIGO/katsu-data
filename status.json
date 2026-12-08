@@ -1,9 +1,9 @@
 {
- "tijd_server": "2026-12-08 21:17:59.399912",
- "tijd_utc": "2026-12-08T19:17:59+00:00",
+ "tijd_server": "2026-12-08 22:23:35.610124",
+ "tijd_utc": "2026-12-08T20:23:35+00:00",
  "verbonden": true,
  "niet_verbonden_sinds": null,
- "stand": "orders",
+ "stand": "loggen",
  "gepauzeerd": false,
  "account": {
   "login": 53090711,
@@ -13,14 +13,8 @@
   "balance": 4859.72,
   "equity": 4859.72
  },
- "laatste_scan": "2026-12-08 21:15:13.825567",
+ "laatste_scan": "2026-12-08 22:15:19.676098",
  "open_trades": [],
  "open_orders": [],
- "fouten": [
-  {
-   "time": "2026-12-06 02:53:40.743611",
-   "kind": "fout",
-   "text": "verbinding met MT5 al 2 min weg (sinds 02:51 server)"
-  }
- ]
+ "fouten": []
 }

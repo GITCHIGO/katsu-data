@@ -16,6 +16,10 @@
   {
    "tijd": "2026-12-09T06:11:48+00:00",
    "tekst": "🚨 **Dringend:** KATSU is op di 08-12 om 21:05 (Belgische tijd) herstart in de stand **\"loggen\"** in plaats van **\"orders\"**. Het ziet signalen nog, maar **plaatst geen orders meer op de demo**. De lots zijn wél goed aangepast (goud 0,01).\n\nWaarschijnlijk is `mode = \"loggen\"` uit het voorbeeldbestand meegekomen bij het aanpassen van de lots. Voorstel: in `C:\\katsu\\config.toml` `mode = \"orders\"` zetten, bewaren en restart.ps1 draaien; daarna in het dashboard kijken of de kop \"orders\" toont. Was \"loggen\" bewust, dan mag je dit negeren — laat het dan even weten in een chat met Claude, dan klopt de dagcheck weer."
+  },
+  {
+   "tijd": "2026-12-09T18:11:07+00:00",
+   "tekst": "LET OP: KATSU staat **nog steeds in de stand \"loggen\"** (status van 17:18 UTC), dus het probleem uit het bericht van vanochtend is niet opgelost: er worden geen orders op de demo geplaatst.\n\n- Goed nieuws: vandaag kwamen er **geen nieuwe signalen** (alle scans: 0 nieuw, 0 gemist), dus er is vandaag nog geen trade misgelopen.\n- Verder gezond: verbonden, status vers, geen fouten. Twee korte verbindingsonderbrekingen met MT5 (05:24, 0,8 min en 16:31, 0,3 min), allebei vanzelf hersteld.\n- Zet KATSU op de VPS terug in de stand **orders** vóór de volgende signalen komen; als je niet zeker weet hoe, vraag het in een chat met Claude. Ik pas zelf niets aan op de VPS."
   }
  ]
 }

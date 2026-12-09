@@ -12,6 +12,10 @@
   {
    "tijd": "2026-12-07T18:11:06+00:00",
    "tekst": "LET OP: de controle backtest ↔ MT5 staat op **89% (25 van 28 trades gelijk)**, net onder de grens van 90% uit werkregel 5 (\"onder 90%: niets verder bouwen\").\n\n- KATSU zelf draait goed: verbonden, status vers (17:18 UTC), geen fouten vandaag. Vandaag 1 trade: T1 XAUUSD LONG, limiet 3765.59, gevuld op 3765.76 (1,7 pip slechter dan de backtest), loopt nog.\n- De 3 verschillen: (1) EURUSD 04-11 03:45 **alleen live** (+0,67R), (2) EURUSD 04-11 05:00 **alleen backtest** (−1,05R) — samen lijkt dat één signaal dat live en backtest op een ander moment namen; (3) **nieuw:** GBPUSD 03-12 15:45 SHORT **alleen backtest** (backtest: TP, +1,80R) — live heeft deze order niet geplaatst of niet gevuld gekregen.\n- Voorstel: laat in een chat met Claude uitzoeken waarom de GBPUSD-order van 03-12 live ontbrak (niet geplaatst, verlopen, of limiet net niet geraakt?). Tot dan geen nieuwe bouwstappen. Ik pas zelf niets aan."
+  },
+  {
+   "tijd": "2026-12-09T06:11:48+00:00",
+   "tekst": "🚨 **Dringend:** KATSU is op di 08-12 om 21:05 (Belgische tijd) herstart in de stand **\"loggen\"** in plaats van **\"orders\"**. Het ziet signalen nog, maar **plaatst geen orders meer op de demo**. De lots zijn wél goed aangepast (goud 0,01).\n\nWaarschijnlijk is `mode = \"loggen\"` uit het voorbeeldbestand meegekomen bij het aanpassen van de lots. Voorstel: in `C:\\katsu\\config.toml` `mode = \"orders\"` zetten, bewaren en restart.ps1 draaien; daarna in het dashboard kijken of de kop \"orders\" toont. Was \"loggen\" bewust, dan mag je dit negeren — laat het dan even weten in een chat met Claude, dan klopt de dagcheck weer."
   }
  ]
 }

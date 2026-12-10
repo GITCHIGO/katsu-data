@@ -20,6 +20,10 @@
   {
    "tijd": "2026-12-09T18:11:07+00:00",
    "tekst": "LET OP: KATSU staat **nog steeds in de stand \"loggen\"** (status van 17:18 UTC), dus het probleem uit het bericht van vanochtend is niet opgelost: er worden geen orders op de demo geplaatst.\n\n- Goed nieuws: vandaag kwamen er **geen nieuwe signalen** (alle scans: 0 nieuw, 0 gemist), dus er is vandaag nog geen trade misgelopen.\n- Verder gezond: verbonden, status vers, geen fouten. Twee korte verbindingsonderbrekingen met MT5 (05:24, 0,8 min en 16:31, 0,3 min), allebei vanzelf hersteld.\n- Zet KATSU op de VPS terug in de stand **orders** vóór de volgende signalen komen; als je niet zeker weet hoe, vraag het in een chat met Claude. Ik pas zelf niets aan op de VPS."
+  },
+  {
+   "tijd": "2026-12-10T06:11:25+00:00",
+   "tekst": "🚨 **Dringend:** KATSU staat nog steeds in de stand **\"loggen\"** en heeft daardoor vannacht **voor het eerst echte trades gemist**.\n\n- Test #1 gaf 3 signalen op goud SHORT (02:30, 03:30 en 04:00 servertijd); er ging geen enkele order naar MT5.\n- Volgens de backtest haalde de eerste **TP (+2,00R)**. Die van 04:00 raakte volgens de koersdata waarschijnlijk de SL (±−1R, mijn schatting).\n\n**Oplossing:** zet in `C:\\katsu\\config.toml` `mode = \"orders\"`, bewaar en draai restart.ps1. Kijk daarna of het dashboard \"orders\" toont. Haal de gemiste trades niet met de hand in. Ik pas zelf niets aan."
   }
  ]
 }

@@ -9,3 +9,8 @@
 {"time": "2026-12-10 01:45:19.230788", "kind": "scan", "text": "scan tot 10-12 01:45 · 0 nieuw, 0 gemist · 17.0s"}
 {"time": "2026-12-10 02:00:17.649463", "kind": "scan", "text": "scan tot 10-12 02:00 · 0 nieuw, 0 gemist · 19.9s"}
 {"time": "2026-12-10 02:15:18.982449", "kind": "scan", "text": "scan tot 10-12 02:15 · 0 nieuw, 0 gemist · 15.0s"}
+{"time": "2026-12-10 02:30:10.804494", "kind": "scan", "text": "scan tot 10-12 02:30 · 1 nieuw, 0 gemist · 13.8s"}
+{"time": "2026-12-10 02:30:10.804494", "kind": "signaal", "text": "T1 · XAUUSD · SHORT: nieuw signaal (stand loggen: geen order) · limiet 3820.25 · SL 3845.36", "order": "T1-XAU-2612100230-1", "discord": true}
+{"time": "2026-12-10 02:45:15.974809", "kind": "scan", "text": "scan tot 10-12 02:45 · 0 nieuw, 0 gemist · 14.1s"}
+{"time": "2026-12-10 03:00:11.478853", "kind": "scan", "text": "scan tot 10-12 03:00 · 0 nieuw, 0 gemist · 29.0s"}
+{"time": "2026-12-10 03:15:12.195281", "kind": "scan", "text": "scan tot 10-12 03:15 · 0 nieuw, 0 gemist · 17.1s"}

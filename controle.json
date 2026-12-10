@@ -1,9 +1,9 @@
 {
  "start": "2026-10-21 08:30:00",
  "signalen": {
-  "backtest": 53,
-  "live": 53,
-  "gelijk": 53,
+  "backtest": 54,
+  "live": 54,
+  "gelijk": 54,
   "pct": 1.0,
   "alleen_backtest": [],
   "alleen_live": []
@@ -509,8 +509,8 @@
    "t_sig": "2026-12-10 02:30",
    "richting": "SHORT",
    "bt_fill": 3820.2547200000004,
-   "bt_uit": "loopt",
-   "bt_R": null,
+   "bt_uit": "TP",
+   "bt_R": 1.9969791215234747,
    "live_fill": null,
    "live_uit": null,
    "live_R": null,

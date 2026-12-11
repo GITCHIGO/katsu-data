@@ -28,6 +28,10 @@
   {
    "tijd": "2026-12-10T18:10:55+00:00",
    "tekst": "LET OP: KATSU staat **nog steeds in de stand \"loggen\"** (status 17:18 UTC) en plaatst dus geen orders op de demo.\n\nStand van de 3 gemiste goud SHORT-signalen van vannacht, volgens de backtest (servertijd):\n- 02:30, limiet 3820,25: **TP, +2,00R**\n- 04:00, limiet 3771,10: **SL, −1,01R** (de schatting van vanochtend klopte)\n- 03:30, limiet 3800,28: **loopt nog**, rond +1,6R bij goud ±3729 (mijn berekening op de laatste M15-slotkoers, vóór kosten)\n\nGesloten samen dus ongeveer **+1R gemist**; de derde kan daar nog bij komen of weer wegvallen. Sinds 04:00 geen nieuwe signalen.\n\n**Oplossing (ongewijzigd):** in `C:\\katsu\\config.toml` `mode = \"orders\"` zetten, bewaren, restart.ps1 draaien en in het dashboard kijken of er \"orders\" staat. Haal de gemiste trades niet met de hand in. Verder is alles gezond: verbonden en geen fouten vandaag. Ik pas zelf niets aan."
+  },
+  {
+   "tijd": "2026-12-11T06:14:00+00:00",
+   "tekst": "LET OP: KATSU staat **nog steeds in de stand \"loggen\"** (status 05:18 UTC vandaag), dus geen orders op de demo.\n\nDe 3 gemiste goud SHORT-signalen van 10-12 zijn volgens de backtest nu alle drie gesloten:\n- 02:30 servertijd: **TP +2,00R**\n- 03:30 servertijd: **TP +1,86R**\n- 04:00 servertijd: **SL −1,01R**\n\nSamen **+2,85R gemist**. Sindsdien geen nieuwe signalen; verder is alles gezond.\n\n**Oplossing (ongewijzigd):** `mode = \"orders\"` in `C:\\katsu\\config.toml`, bewaren, restart.ps1, en in het dashboard controleren. Staat \"loggen\" bewust aan, laat het dan weten in een chat met Claude. Ik pas zelf niets aan."
   }
  ]
 }

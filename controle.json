@@ -552,6 +552,23 @@
    "commissie": null,
    "swap": null,
    "status": "stand loggen (telt niet mee)"
+  },
+  {
+   "key": "Test #1 (FVG)|GBPUSD|2026-12-11 13:15|SHORT|1.296042",
+   "setup": "T1",
+   "markt": "GBPUSD",
+   "t_sig": "2026-12-11 13:15",
+   "richting": "SHORT",
+   "bt_fill": 1.2960416799999999,
+   "bt_uit": "loopt",
+   "bt_R": null,
+   "live_fill": null,
+   "live_uit": null,
+   "live_R": null,
+   "slippage_pips": null,
+   "commissie": null,
+   "swap": null,
+   "status": "stand loggen (telt niet mee)"
   }
  ],
  "overeenkomst": 0.8928571428571429,

@@ -4264,8 +4264,78 @@
      "T1 · GBPUSD · SHORT: nieuw signaal (stand loggen: geen order) · limiet 1.29604 · SL 1.29706"
     ]
    ]
+  },
+  {
+   "id": "T1-EUR-2612111530-1",
+   "key": "Test #1 (FVG)|EURUSD|2026-12-11 15:30|SHORT|1.081864",
+   "setup": "Test #1 (FVG)",
+   "market": "EURUSD",
+   "direction": "SHORT",
+   "kind": "limit",
+   "t_sig": "2026-12-11 15:30:00",
+   "anchor": 1.08293,
+   "atr": 0.0007885714285714876,
+   "limit": 1.08186404,
+   "tp_plan": 1.07653,
+   "cancel": 1.0795744057142855,
+   "max_rr": 2.0,
+   "valid_until": null,
+   "valid_bars": 480,
+   "close_eod": false,
+   "tp_mode": "vast",
+   "leg_high": null,
+   "lot": 0.1,
+   "magic": 710101,
+   "features": {
+    "soort": "FVG",
+    "richting": "short",
+    "sweep_dag": "nee",
+    "fvg_nummer": "eerste",
+    "trend_m15": "tegen",
+    "trend_h1": "neutraal",
+    "trend_h4": "neutraal",
+    "trend_d1": "neutraal",
+    "sessie": "overlap",
+    "weekdag": "vr",
+    "volatiliteit": "hoog",
+    "amd_variant": "n.v.t.",
+    "zone_tf": "n.v.t.",
+    "zone_entry": "n.v.t.",
+    "sweep_azie": "ja",
+    "kosten": "0,1–0,2R",
+    "nfp_dag": "nee"
+   },
+   "state": "log",
+   "reason": "nieuw signaal (stand loggen: geen order) · limiet 1.08186 · SL 1.08302",
+   "ticket": null,
+   "position": null,
+   "sl": 1.08302,
+   "tp": null,
+   "fill_px": null,
+   "fill_time": null,
+   "exit_px": null,
+   "exit_time": null,
+   "exit_reason": null,
+   "risk_px": null,
+   "risk_money": null,
+   "profit": null,
+   "commission": null,
+   "swap": null,
+   "net": null,
+   "r_net": null,
+   "pips": null,
+   "parked": false,
+   "close_why": null,
+   "checked_bar": null,
+   "history": [
+    [
+     "2026-12-11 15:30:14.098205",
+     "signaal",
+     "T1 · EURUSD · SHORT: nieuw signaal (stand loggen: geen order) · limiet 1.08186 · SL 1.08302"
+    ]
+   ]
   }
  ],
  "paused": false,
- "last_scan": "2026-12-11 15:15:00"
+ "last_scan": "2026-12-11 16:15:00"
 }

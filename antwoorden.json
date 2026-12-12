@@ -32,6 +32,10 @@
   {
    "tijd": "2026-12-11T06:14:00+00:00",
    "tekst": "LET OP: KATSU staat **nog steeds in de stand \"loggen\"** (status 05:18 UTC vandaag), dus geen orders op de demo.\n\nDe 3 gemiste goud SHORT-signalen van 10-12 zijn volgens de backtest nu alle drie gesloten:\n- 02:30 servertijd: **TP +2,00R**\n- 03:30 servertijd: **TP +1,86R**\n- 04:00 servertijd: **SL −1,01R**\n\nSamen **+2,85R gemist**. Sindsdien geen nieuwe signalen; verder is alles gezond.\n\n**Oplossing (ongewijzigd):** `mode = \"orders\"` in `C:\\katsu\\config.toml`, bewaren, restart.ps1, en in het dashboard controleren. Staat \"loggen\" bewust aan, laat het dan weten in een chat met Claude. Ik pas zelf niets aan."
+  },
+  {
+   "tijd": "2026-12-12T06:15:00+00:00",
+   "tekst": "LET OP: KATSU staat **nog steeds in de stand \"loggen\"** (4e dag, status 05:18 UTC vandaag), dus geen orders op de demo.\n\nSinds gisteren nog een trade gemist: T1 GBPUSD SHORT (11-12, 13:15 servertijd) → backtest **TP +1,10R**. Totaal gemist in stand loggen: 4 trades, **+3,95R**.\n\nGoed nieuws: Test #1 haalt in de vooruit-test 20 trades met gemiddeld **+0,51R** → eerste stopregel geslaagd.\n\n**Oplossing (vóór de markt maandagnacht opent):** `mode = \"orders\"` in `C:\\katsu\\config.toml`, bewaren, restart.ps1, en in het dashboard controleren. Staat \"loggen\" bewust aan, laat het weten in een chat met Claude. Ik pas zelf niets aan."
   }
  ]
 }

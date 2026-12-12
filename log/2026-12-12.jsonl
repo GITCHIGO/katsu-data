@@ -93,3 +93,11 @@
 {"time": "2026-12-12 17:50:17.053366", "kind": "scan", "text": "scan tot 12-12 17:45 · 0 nieuw, 0 gemist · 13.3s"}
 {"time": "2026-12-12 18:00:11.855497", "kind": "scan", "text": "scan tot 12-12 18:00 · 0 nieuw, 0 gemist · 15.4s"}
 {"time": "2026-12-12 18:15:18.714198", "kind": "scan", "text": "scan tot 12-12 18:15 · 0 nieuw, 0 gemist · 13.3s"}
+{"time": "2026-12-12 18:30:13.440043", "kind": "scan", "text": "scan tot 12-12 18:30 · 0 nieuw, 0 gemist · 16.1s"}
+{"time": "2026-12-12 18:45:10.798789", "kind": "scan", "text": "scan tot 12-12 18:45 · 0 nieuw, 0 gemist · 12.4s"}
+{"time": "2026-12-12 18:50:20.985875", "kind": "info", "text": "verbinding met MT5 weg (melding in Discord pas na 2 min)"}
+{"time": "2026-12-12 18:51:11.009186", "kind": "info", "text": "verbinding met MT5 terug na 0.8 min"}
+{"time": "2026-12-12 18:51:31.011503", "kind": "info", "text": "verbinding met MT5 weg (melding in Discord pas na 2 min)"}
+{"time": "2026-12-12 18:52:11.032875", "kind": "info", "text": "verbinding met MT5 terug na 0.7 min"}
+{"time": "2026-12-12 19:00:11.186102", "kind": "scan", "text": "scan tot 12-12 19:00 · 0 nieuw, 0 gemist · 13.5s"}
+{"time": "2026-12-12 19:15:16.007050", "kind": "scan", "text": "scan tot 12-12 19:15 · 0 nieuw, 0 gemist · 14.1s"}

@@ -1,6 +1,6 @@
 {
- "tijd_server": "2026-12-12 11:17:57.607006",
- "tijd_utc": "2026-12-12T09:17:57+00:00",
+ "tijd_server": "2026-12-12 12:18:02.105318",
+ "tijd_utc": "2026-12-12T10:18:02+00:00",
  "verbonden": true,
  "niet_verbonden_sinds": null,
  "stand": "loggen",
@@ -13,8 +13,19 @@
   "balance": 4859.72,
   "equity": 4859.72
  },
- "laatste_scan": "2026-12-12 11:15:12.373570",
+ "laatste_scan": "2026-12-12 12:16:26.069533",
  "open_trades": [],
  "open_orders": [],
- "fouten": []
+ "fouten": [
+  {
+   "time": "2026-12-12 12:16:16.068328",
+   "kind": "fout",
+   "text": "verbinding met MT5 al 2 min weg (sinds 12:14 server)"
+  },
+  {
+   "time": "2026-12-12 11:50:08.911524",
+   "kind": "fout",
+   "text": "verbinding met MT5 al 2 min weg (sinds 11:48 server)"
+  }
+ ]
 }

@@ -1,6 +1,6 @@
 {
- "tijd_server": "2026-12-13 06:18:07.877880",
- "tijd_utc": "2026-12-13T04:18:07+00:00",
+ "tijd_server": "2026-12-13 07:18:05.001895",
+ "tijd_utc": "2026-12-13T05:18:05+00:00",
  "verbonden": true,
  "niet_verbonden_sinds": null,
  "stand": "loggen",
@@ -13,7 +13,7 @@
   "balance": 4859.72,
   "equity": 4859.72
  },
- "laatste_scan": "2026-12-13 06:15:17.459152",
+ "laatste_scan": "2026-12-13 07:15:11.676252",
  "open_trades": [],
  "open_orders": [],
  "fouten": [

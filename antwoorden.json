@@ -40,6 +40,10 @@
   {
    "tijd": "2026-12-13T06:20:00+00:00",
    "tekst": "ACTIE NODIG: KATSU staat **nog steeds in de stand \"loggen\"** (5e dag, status 05:18 UTC vandaag), dus geen orders op de demo. De markt opent **vannacht rond 23:00 Belgische tijd**.\n\n**Oplossing:** `mode = \"orders\"` in `C:\\katsu\\config.toml`, bewaren, restart.ps1, en in het dashboard controleren. Staat \"loggen\" bewust aan, laat het weten in een chat met Claude.\n\nOok: zaterdag viel de verbinding met MT5 12 keer weg (langste 8,5 min). De markt was dicht, dus geen schade; waarschijnlijk onderhoud bij de broker. Kijk maandag of het stopt. Ik pas zelf niets aan."
+  },
+  {
+   "tijd": "2026-12-14T06:20:00+00:00",
+   "tekst": "**Herinnering (dagcheck 14-12):** KATSU staat nog altijd in de stand **loggen** (6e dag) en de markt is sinds vannacht weer open: er worden dus geen orders geplaatst. Wil je weer handelen, zet dan in `C:\\katsu\\config.toml` `mode = \"orders\"`, bewaar, draai restart.ps1 en kijk of het dashboard \"orders\" toont. Was loggen bewust, laat het weten, dan meld ik het niet meer."
   }
  ]
 }

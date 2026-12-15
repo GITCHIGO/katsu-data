@@ -44,6 +44,11 @@
   {
    "tijd": "2026-12-14T06:20:00+00:00",
    "tekst": "**Herinnering (dagcheck 14-12):** KATSU staat nog altijd in de stand **loggen** (6e dag) en de markt is sinds vannacht weer open: er worden dus geen orders geplaatst. Wil je weer handelen, zet dan in `C:\\katsu\\config.toml` `mode = \"orders\"`, bewaar, draai restart.ps1 en kijk of het dashboard \"orders\" toont. Was loggen bewust, laat het weten, dan meld ik het niet meer."
+  },
+  {
+   "vraag_id": null,
+   "tijd": "2026-12-15T06:15:00+00:00",
+   "tekst": "**Herinnering (dagcheck 15-12):** KATSU staat nog altijd in de stand **loggen** (7e dag), dus er worden geen orders geplaatst. Gisteren kwam er geen enkel signaal, dus er is niets gemist – maar zodra er een signaal komt, gaat het verloren voor de demo. Wil je weer handelen: in `C:\\katsu\\config.toml` `mode = \"orders\"` zetten, bewaren, restart.ps1 draaien en controleren of het dashboard \"orders\" toont. Was loggen bewust, laat het weten in een chat met Claude, dan meld ik het niet meer."
   }
  ]
 }

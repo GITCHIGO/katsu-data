@@ -45,3 +45,8 @@
 {"time": "2026-12-17 10:45:18.179298", "kind": "scan", "text": "scan tot 17-12 10:45 · 0 nieuw, 0 gemist · 14.5s"}
 {"time": "2026-12-17 11:00:14.150575", "kind": "scan", "text": "scan tot 17-12 11:00 · 0 nieuw, 0 gemist · 20.9s"}
 {"time": "2026-12-17 11:15:16.502559", "kind": "scan", "text": "scan tot 17-12 11:15 · 0 nieuw, 0 gemist · 17.6s"}
+{"time": "2026-12-17 11:30:15.522952", "kind": "scan", "text": "scan tot 17-12 11:30 · 0 nieuw, 0 gemist · 18.4s"}
+{"time": "2026-12-17 11:45:15.269036", "kind": "scan", "text": "scan tot 17-12 11:45 · 1 nieuw, 0 gemist · 17.3s"}
+{"time": "2026-12-17 11:45:15.269036", "kind": "signaal", "text": "T1 · EURUSD · LONG: nieuw signaal (stand loggen: geen order) · limiet 1.07011 · SL 1.06942", "order": "T1-EUR-2612171145-1", "discord": true}
+{"time": "2026-12-17 12:00:16.225942", "kind": "scan", "text": "scan tot 17-12 12:00 · 0 nieuw, 0 gemist · 19.0s"}
+{"time": "2026-12-17 12:15:16.717470", "kind": "scan", "text": "scan tot 17-12 12:15 · 0 nieuw, 0 gemist · 17.9s"}

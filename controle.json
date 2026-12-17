@@ -24,7 +24,10 @@
    "slippage_pips": null,
    "commissie": null,
    "swap": null,
-   "status": "stand loggen (telt niet mee)"
+   "status": "stand loggen (telt niet mee)",
+   "bt_sl": 4065.88,
+   "bt_exit": "2026-10-22 14:15:00",
+   "bt_exit_px": 4065.63
   },
   {
    "key": "Test #1 (FVG)|GBPUSD|2026-10-29 06:15|SHORT|1.332547",
@@ -41,7 +44,10 @@
    "slippage_pips": -0.3326000000014595,
    "commissie": -0.66,
    "swap": 0.0,
-   "status": "gelijk"
+   "status": "gelijk",
+   "bt_sl": 1.33372,
+   "bt_exit": "2026-10-29 12:15:00",
+   "bt_exit_px": 1.33027
   },
   {
    "key": "Zone GBPUSD|GBPUSD|2026-10-30 17:00|SHORT|1.342590",
@@ -58,7 +64,10 @@
    "slippage_pips": 0.10000000000065512,
    "commissie": -0.66,
    "swap": 0.0,
-   "status": "gelijk"
+   "status": "gelijk",
+   "bt_sl": 1.3435,
+   "bt_exit": "2026-11-02 10:45:00",
+   "bt_exit_px": 1.34353
   },
   {
    "key": "Zone GBPUSD|GBPUSD|2026-11-02 20:30|SHORT|1.341930",
@@ -75,7 +84,10 @@
    "slippage_pips": -0.2999999999997449,
    "commissie": -0.66,
    "swap": 0.0,
-   "status": "gelijk"
+   "status": "gelijk",
+   "bt_sl": 1.34248,
+   "bt_exit": "2026-11-03 10:00:00",
+   "bt_exit_px": 1.3425099999999999
   },
   {
    "key": "Test #1 (FVG)|XAUUSD|2026-11-03 16:00|LONG|3959.095820",
@@ -92,7 +104,10 @@
    "slippage_pips": -1.958199999999124,
    "commissie": -0.14,
    "swap": -0.93,
-   "status": "gelijk"
+   "status": "gelijk",
+   "bt_sl": 3897.91,
+   "bt_exit": "2026-11-04 07:45:00",
+   "bt_exit_px": 3999.3
   },
   {
    "key": "Test #1 (FVG)|GBPUSD|2026-11-03 17:45|SHORT|1.341442",
@@ -109,7 +124,10 @@
    "slippage_pips": 0.12240000000218743,
    "commissie": -0.66,
    "swap": -0.37,
-   "status": "gelijk"
+   "status": "gelijk",
+   "bt_sl": 1.34337,
+   "bt_exit": "2026-11-04 01:45:00",
+   "bt_exit_px": 1.3434
   },
   {
    "key": "Test #1 (FVG)|EURUSD|2026-11-04 02:45|LONG|1.121184",
@@ -126,7 +144,10 @@
    "slippage_pips": 0.06280000000025154,
    "commissie": -0.66,
    "swap": 0.0,
-   "status": "gelijk"
+   "status": "gelijk",
+   "bt_sl": 1.11982,
+   "bt_exit": "2026-11-04 03:00:00",
+   "bt_exit_px": 1.12295
   },
   {
    "key": "Test #1 (FVG)|EURUSD|2026-11-04 03:45|LONG|1.124099",
@@ -160,7 +181,10 @@
    "slippage_pips": null,
    "commissie": null,
    "swap": null,
-   "status": "alleen backtest"
+   "status": "alleen backtest",
+   "bt_sl": 1.12255,
+   "bt_exit": "2026-11-04 07:15:00",
+   "bt_exit_px": 1.12252
   },
   {
    "key": "Test #1 (FVG)|GBPUSD|2026-11-05 14:30|LONG|1.346447",
@@ -177,7 +201,10 @@
    "slippage_pips": 0.029999999997532,
    "commissie": -0.66,
    "swap": 0.0,
-   "status": "gelijk"
+   "status": "gelijk",
+   "bt_sl": 1.34444,
+   "bt_exit": "2026-11-05 17:15:00",
+   "bt_exit_px": 1.34829
   },
   {
    "key": "Zone GBPUSD|GBPUSD|2026-11-12 09:45|LONG|1.325640",
@@ -194,7 +221,10 @@
    "slippage_pips": 0.0,
    "commissie": -0.66,
    "swap": 0.0,
-   "status": "gelijk"
+   "status": "gelijk",
+   "bt_sl": 1.3247,
+   "bt_exit": "2026-11-12 16:45:00",
+   "bt_exit_px": 1.32467
   },
   {
    "key": "Test #1 (FVG)|EURUSD|2026-11-12 17:45|SHORT|1.106384",
@@ -211,7 +241,10 @@
    "slippage_pips": -0.2561999999994846,
    "commissie": -0.66,
    "swap": 0.26,
-   "status": "gelijk"
+   "status": "gelijk",
+   "bt_sl": 1.10996,
+   "bt_exit": "2026-11-16 20:15:00",
+   "bt_exit_px": 1.09923
   },
   {
    "key": "Zone GBPUSD|GBPUSD|2026-11-16 14:15|LONG|1.318900",
@@ -228,7 +261,10 @@
    "slippage_pips": -0.2999999999997449,
    "commissie": -0.66,
    "swap": 0.0,
-   "status": "gelijk"
+   "status": "gelijk",
+   "bt_sl": 1.31821,
+   "bt_exit": "2026-11-16 17:45:00",
+   "bt_exit_px": 1.3181800000000001
   },
   {
    "key": "Test #1 (FVG)|GBPUSD|2026-11-17 15:45|SHORT|1.318961",
@@ -245,7 +281,10 @@
    "slippage_pips": -0.39439999999890674,
    "commissie": -0.66,
    "swap": 0.0,
-   "status": "gelijk"
+   "status": "gelijk",
+   "bt_sl": 1.32002,
+   "bt_exit": "2026-11-17 16:15:00",
+   "bt_exit_px": 1.32005
   },
   {
    "key": "AMD-extra (#386)|XAUUSD|2026-11-18 07:30|LONG|mkt",
@@ -262,7 +301,10 @@
    "slippage_pips": 21.900000000000546,
    "commissie": -0.14,
    "swap": 0.0,
-   "status": "gelijk"
+   "status": "gelijk",
+   "bt_sl": 3779.19,
+   "bt_exit": "2026-11-18 08:15:00",
+   "bt_exit_px": 3778.94
   },
   {
    "key": "AMD-extra (#386)|XAUUSD|2026-11-20 08:00|LONG|mkt",
@@ -279,7 +321,10 @@
    "slippage_pips": -21.99999999999818,
    "commissie": -0.14,
    "swap": 0.0,
-   "status": "gelijk"
+   "status": "gelijk",
+   "bt_sl": 3512.17,
+   "bt_exit": "2026-11-20 20:15:00",
+   "bt_exit_px": 3511.92
   },
   {
    "key": "AMD-extra (#386)|XAUUSD|2026-11-23 10:15|SHORT|mkt",
@@ -296,7 +341,10 @@
    "slippage_pips": 16.400000000003274,
    "commissie": -0.14,
    "swap": 0.0,
-   "status": "gelijk"
+   "status": "gelijk",
+   "bt_sl": 3638.08,
+   "bt_exit": "2026-11-23 15:45:00",
+   "bt_exit_px": 3638.33
   },
   {
    "key": "AMD-extra (#386)|EURUSD|2026-11-23 11:45|SHORT|mkt",
@@ -313,7 +361,10 @@
    "slippage_pips": -0.8999999999992347,
    "commissie": -0.66,
    "swap": 0.0,
-   "status": "gelijk"
+   "status": "gelijk",
+   "bt_sl": 1.10066,
+   "bt_exit": "2026-11-23 12:00:00",
+   "bt_exit_px": 1.09714
   },
   {
    "key": "Zone GBPUSD|GBPUSD|2026-11-23 21:15|LONG|1.301820",
@@ -330,7 +381,10 @@
    "slippage_pips": -0.1999999999990898,
    "commissie": -0.66,
    "swap": 0.0,
-   "status": "gelijk"
+   "status": "gelijk",
+   "bt_sl": 1.30097,
+   "bt_exit": "2026-11-30 17:15:00",
+   "bt_exit_px": 1.30352
   },
   {
    "key": "Test #1 (FVG)|EURUSD|2026-11-24 17:30|SHORT|1.097209",
@@ -347,7 +401,10 @@
    "slippage_pips": -0.009000000000813912,
    "commissie": -0.66,
    "swap": 0.11,
-   "status": "gelijk"
+   "status": "gelijk",
+   "bt_sl": 1.09811,
+   "bt_exit": "2026-11-25 04:45:00",
+   "bt_exit_px": 1.09542
   },
   {
    "key": "AMD-extra (#386)|XAUUSD|2026-11-25 10:45|LONG|3528.776000",
@@ -364,7 +421,10 @@
    "slippage_pips": 0.1400000000012369,
    "commissie": -0.14,
    "swap": 0.0,
-   "status": "gelijk"
+   "status": "gelijk",
+   "bt_sl": 3511.39,
+   "bt_exit": "2026-11-25 13:30:00",
+   "bt_exit_px": 3511.14
   },
   {
    "key": "Test #1 (FVG)|EURUSD|2026-11-27 12:30|SHORT|1.096014",
@@ -381,7 +441,10 @@
    "slippage_pips": 0.038200000000987444,
    "commissie": -0.66,
    "swap": 0.0,
-   "status": "gelijk"
+   "status": "gelijk",
+   "bt_sl": 1.09663,
+   "bt_exit": "2026-11-27 13:45:00",
+   "bt_exit_px": 1.09666
   },
   {
    "key": "Test #1 (FVG)|XAUUSD|2026-11-30 17:15|LONG|3631.273520",
@@ -398,7 +461,10 @@
    "slippage_pips": -1.8351999999958934,
    "commissie": -0.14,
    "swap": -0.91,
-   "status": "gelijk"
+   "status": "gelijk",
+   "bt_sl": 3607.19,
+   "bt_exit": "2026-12-01 02:00:00",
+   "bt_exit_px": 3606.94
   },
   {
    "key": "Test #1 (FVG)|EURUSD|2026-12-01 17:30|SHORT|1.087298",
@@ -415,7 +481,10 @@
    "slippage_pips": 0.08499999999855845,
    "commissie": -0.66,
    "swap": 0.11,
-   "status": "gelijk"
+   "status": "gelijk",
+   "bt_sl": 1.08932,
+   "bt_exit": "2026-12-02 18:45:00",
+   "bt_exit_px": 1.08326
   },
   {
    "key": "AMD-extra (#386)|XAUUSD|2026-12-03 11:00|SHORT|mkt",
@@ -432,7 +501,10 @@
    "slippage_pips": -24.700000000002547,
    "commissie": -0.14,
    "swap": 0.0,
-   "status": "gelijk"
+   "status": "gelijk",
+   "bt_sl": 3691.83,
+   "bt_exit": "2026-12-03 11:45:00",
+   "bt_exit_px": 3692.08
   },
   {
    "key": "Test #1 (FVG)|GBPUSD|2026-12-03 15:45|SHORT|1.297684",
@@ -449,7 +521,10 @@
    "slippage_pips": null,
    "commissie": null,
    "swap": null,
-   "status": "alleen backtest"
+   "status": "alleen backtest",
+   "bt_sl": 1.29894,
+   "bt_exit": "2026-12-04 07:30:00",
+   "bt_exit_px": 1.29526
   },
   {
    "key": "Test #1 (FVG)|GBPUSD|2026-12-03 16:30|SHORT|1.296844",
@@ -466,7 +541,10 @@
    "slippage_pips": -1.0617999999995575,
    "commissie": -0.66,
    "swap": 0.0,
-   "status": "gelijk"
+   "status": "gelijk",
+   "bt_sl": 1.29766,
+   "bt_exit": "2026-12-03 16:45:00",
+   "bt_exit_px": 1.29769
   },
   {
    "key": "AMD-extra (#386)|EURUSD|2026-12-04 10:30|LONG|mkt",
@@ -483,7 +561,10 @@
    "slippage_pips": 0.2999999999997449,
    "commissie": -0.66,
    "swap": 0.0,
-   "status": "gelijk"
+   "status": "gelijk",
+   "bt_sl": 1.07973,
+   "bt_exit": "2026-12-04 12:30:00",
+   "bt_exit_px": 1.0797
   },
   {
    "key": "Test #1 (FVG)|XAUUSD|2026-12-07 17:00|LONG|3765.587320",
@@ -500,7 +581,10 @@
    "slippage_pips": 1.7268000000012762,
    "commissie": -0.14,
    "swap": 0.0,
-   "status": "gelijk"
+   "status": "gelijk",
+   "bt_sl": 3750.29,
+   "bt_exit": "2026-12-07 19:15:00",
+   "bt_exit_px": 3750.04
   },
   {
    "key": "Test #1 (FVG)|XAUUSD|2026-12-10 02:30|SHORT|3820.254720",
@@ -517,7 +601,10 @@
    "slippage_pips": null,
    "commissie": null,
    "swap": null,
-   "status": "stand loggen (telt niet mee)"
+   "status": "stand loggen (telt niet mee)",
+   "bt_sl": 3845.36,
+   "bt_exit": "2026-12-10 03:30:00",
+   "bt_exit_px": 3770.04
   },
   {
    "key": "Test #1 (FVG)|XAUUSD|2026-12-10 03:30|SHORT|3800.279840",
@@ -534,7 +621,10 @@
    "slippage_pips": null,
    "commissie": null,
    "swap": null,
-   "status": "stand loggen (telt niet mee)"
+   "status": "stand loggen (telt niet mee)",
+   "bt_sl": 3844.62,
+   "bt_exit": "2026-12-10 19:15:00",
+   "bt_exit_px": 3717.54
   },
   {
    "key": "Test #1 (FVG)|XAUUSD|2026-12-10 04:00|SHORT|3771.102220",
@@ -551,7 +641,10 @@
    "slippage_pips": null,
    "commissie": null,
    "swap": null,
-   "status": "stand loggen (telt niet mee)"
+   "status": "stand loggen (telt niet mee)",
+   "bt_sl": 3797.41,
+   "bt_exit": "2026-12-10 06:45:00",
+   "bt_exit_px": 3797.66
   },
   {
    "key": "Test #1 (FVG)|GBPUSD|2026-12-11 13:15|SHORT|1.296042",
@@ -568,7 +661,10 @@
    "slippage_pips": null,
    "commissie": null,
    "swap": null,
-   "status": "stand loggen (telt niet mee)"
+   "status": "stand loggen (telt niet mee)",
+   "bt_sl": 1.29706,
+   "bt_exit": "2026-12-11 15:30:00",
+   "bt_exit_px": 1.29484
   },
   {
    "key": "Test #1 (FVG)|EURUSD|2026-12-17 11:45|LONG|1.070111",
@@ -585,7 +681,10 @@
    "slippage_pips": null,
    "commissie": null,
    "swap": null,
-   "status": "stand loggen (telt niet mee)"
+   "status": "stand loggen (telt niet mee)",
+   "bt_sl": 1.06942,
+   "bt_exit": "2026-12-17 14:45:00",
+   "bt_exit_px": 1.0713
   }
  ],
  "overeenkomst": 0.8928571428571429,

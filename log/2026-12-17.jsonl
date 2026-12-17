@@ -50,3 +50,7 @@
 {"time": "2026-12-17 11:45:15.269036", "kind": "signaal", "text": "T1 · EURUSD · LONG: nieuw signaal (stand loggen: geen order) · limiet 1.07011 · SL 1.06942", "order": "T1-EUR-2612171145-1", "discord": true}
 {"time": "2026-12-17 12:00:16.225942", "kind": "scan", "text": "scan tot 17-12 12:00 · 0 nieuw, 0 gemist · 19.0s"}
 {"time": "2026-12-17 12:15:16.717470", "kind": "scan", "text": "scan tot 17-12 12:15 · 0 nieuw, 0 gemist · 17.9s"}
+{"time": "2026-12-17 12:30:15.999815", "kind": "scan", "text": "scan tot 17-12 12:30 · 0 nieuw, 0 gemist · 15.2s"}
+{"time": "2026-12-17 12:45:12.748450", "kind": "scan", "text": "scan tot 17-12 12:45 · 0 nieuw, 0 gemist · 15.5s"}
+{"time": "2026-12-17 13:00:19.655340", "kind": "scan", "text": "scan tot 17-12 13:00 · 0 nieuw, 0 gemist · 18.2s"}
+{"time": "2026-12-17 13:15:11.636690", "kind": "scan", "text": "scan tot 17-12 13:15 · 0 nieuw, 0 gemist · 15.1s"}

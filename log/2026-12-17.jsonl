@@ -54,3 +54,8 @@
 {"time": "2026-12-17 12:45:12.748450", "kind": "scan", "text": "scan tot 17-12 12:45 · 0 nieuw, 0 gemist · 15.5s"}
 {"time": "2026-12-17 13:00:19.655340", "kind": "scan", "text": "scan tot 17-12 13:00 · 0 nieuw, 0 gemist · 18.2s"}
 {"time": "2026-12-17 13:15:11.636690", "kind": "scan", "text": "scan tot 17-12 13:15 · 0 nieuw, 0 gemist · 15.1s"}
+{"time": "2026-12-17 13:30:18.343802", "kind": "scan", "text": "scan tot 17-12 13:30 · 0 nieuw, 0 gemist · 15.4s"}
+{"time": "2026-12-17 13:45:15.132324", "kind": "scan", "text": "scan tot 17-12 13:45 · 0 nieuw, 0 gemist · 15.3s"}
+{"time": "2026-12-17 14:00:11.741887", "kind": "scan", "text": "scan tot 17-12 14:00 · 0 nieuw, 0 gemist · 23.7s"}
+{"time": "2026-12-17 14:15:16.888457", "kind": "scan", "text": "scan tot 17-12 14:15 · 1 nieuw, 0 gemist · 15.6s"}
+{"time": "2026-12-17 14:15:16.888457", "kind": "signaal", "text": "T1 · GBPUSD · SHORT: nieuw signaal (stand loggen: geen order) · limiet 1.27787 · SL 1.27898", "order": "T1-GBP-2612171415-1", "discord": true}

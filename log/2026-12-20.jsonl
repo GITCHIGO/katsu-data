@@ -61,3 +61,9 @@
 {"time": "2026-12-20 13:45:15.826385", "kind": "scan", "text": "scan tot 20-12 13:45 · 0 nieuw, 0 gemist · 15.8s"}
 {"time": "2026-12-20 14:00:12.867090", "kind": "scan", "text": "scan tot 20-12 14:00 · 0 nieuw, 0 gemist · 14.8s"}
 {"time": "2026-12-20 14:15:19.019868", "kind": "scan", "text": "scan tot 20-12 14:15 · 0 nieuw, 0 gemist · 11.8s"}
+{"time": "2026-12-20 14:30:17.851239", "kind": "scan", "text": "scan tot 20-12 14:30 · 0 nieuw, 0 gemist · 13.4s"}
+{"time": "2026-12-20 14:45:12.503312", "kind": "scan", "text": "scan tot 20-12 14:45 · 0 nieuw, 0 gemist · 13.2s"}
+{"time": "2026-12-20 14:53:46.943920", "kind": "info", "text": "verbinding met MT5 weg (melding in Discord pas na 2 min)"}
+{"time": "2026-12-20 14:54:06.945030", "kind": "info", "text": "verbinding met MT5 terug na 0.3 min"}
+{"time": "2026-12-20 15:00:17.015800", "kind": "scan", "text": "scan tot 20-12 15:00 · 0 nieuw, 0 gemist · 15.2s"}
+{"time": "2026-12-20 15:15:13.456023", "kind": "scan", "text": "scan tot 20-12 15:15 · 0 nieuw, 0 gemist · 14.0s"}

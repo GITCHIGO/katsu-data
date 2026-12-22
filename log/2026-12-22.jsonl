@@ -56,3 +56,9 @@
 {"time": "2026-12-22 12:07:28.259940", "kind": "geannuleerd", "text": "T1 · EURUSD · LONG: TP-niveau eerst geraakt vóór de vulling", "order": "T1-EUR-2612221045-1", "discord": true}
 {"time": "2026-12-22 12:15:18.345417", "kind": "scan", "text": "scan tot 22-12 12:15 · 1 nieuw, 0 gemist · 14.9s"}
 {"time": "2026-12-22 12:15:18.345417", "kind": "geplaatst", "text": "T1 · EURUSD · LONG: limiet 1.07133 · SL 1.07059 · TP 1.0728 · 0.1 lot · geldig tot 480 M15-candles", "order": "T1-EUR-2612221215-1", "discord": true}
+{"time": "2026-12-22 12:18:16.124011", "kind": "gevuld", "text": "T1 · EURUSD · LONG: gevuld op 1.07133 · SL 1.07059 · TP 1.0728", "order": "T1-EUR-2612221215-1", "discord": true}
+{"time": "2026-12-22 12:24:36.243344", "kind": "gesloten", "text": "T1 · EURUSD · LONG: gesloten (SL) op 1.07059 · -1.10R · -7.4 pips · -7.57", "order": "T1-EUR-2612221215-1", "discord": true}
+{"time": "2026-12-22 12:30:16.359961", "kind": "scan", "text": "scan tot 22-12 12:30 · 0 nieuw, 0 gemist · 15.1s"}
+{"time": "2026-12-22 12:45:12.810309", "kind": "scan", "text": "scan tot 22-12 12:45 · 0 nieuw, 0 gemist · 15.2s"}
+{"time": "2026-12-22 13:00:19.358844", "kind": "scan", "text": "scan tot 22-12 13:00 · 0 nieuw, 0 gemist · 20.2s"}
+{"time": "2026-12-22 13:15:10.887759", "kind": "scan", "text": "scan tot 22-12 13:15 · 0 nieuw, 0 gemist · 16.4s"}

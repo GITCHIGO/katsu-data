@@ -41,3 +41,9 @@
 {"time": "2026-12-22 09:45:14.477159", "kind": "scan", "text": "scan tot 22-12 09:45 · 0 nieuw, 0 gemist · 12.7s"}
 {"time": "2026-12-22 10:00:18.443048", "kind": "scan", "text": "scan tot 22-12 10:00 · 0 nieuw, 0 gemist · 18.9s"}
 {"time": "2026-12-22 10:15:16.639615", "kind": "scan", "text": "scan tot 22-12 10:15 · 0 nieuw, 0 gemist · 16.1s"}
+{"time": "2026-12-22 10:30:14.098129", "kind": "scan", "text": "scan tot 22-12 10:30 · 0 nieuw, 0 gemist · 17.5s"}
+{"time": "2026-12-22 10:45:12.890646", "kind": "scan", "text": "scan tot 22-12 10:45 · 1 nieuw, 0 gemist · 18.4s"}
+{"time": "2026-12-22 10:45:12.890646", "kind": "geplaatst", "text": "T1 · EURUSD · LONG: limiet 1.06999 · SL 1.06783 · TP 1.07184 · 0.1 lot · geldig tot 480 M15-candles", "order": "T1-EUR-2612221045-1", "discord": true}
+{"time": "2026-12-22 11:00:12.651933", "kind": "scan", "text": "scan tot 22-12 11:00 · 0 nieuw, 0 gemist · 21.7s"}
+{"time": "2026-12-22 11:15:15.796960", "kind": "scan", "text": "scan tot 22-12 11:15 · 1 nieuw, 0 gemist · 17.4s"}
+{"time": "2026-12-22 11:15:15.796960", "kind": "geplaatst", "text": "T1 · EURUSD · LONG: limiet 1.0709 · SL 1.07002 · TP 1.07184 · 0.1 lot · geldig tot 480 M15-candles", "order": "T1-EUR-2612221115-1", "discord": true}

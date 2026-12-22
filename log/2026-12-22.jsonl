@@ -47,3 +47,12 @@
 {"time": "2026-12-22 11:00:12.651933", "kind": "scan", "text": "scan tot 22-12 11:00 · 0 nieuw, 0 gemist · 21.7s"}
 {"time": "2026-12-22 11:15:15.796960", "kind": "scan", "text": "scan tot 22-12 11:15 · 1 nieuw, 0 gemist · 17.4s"}
 {"time": "2026-12-22 11:15:15.796960", "kind": "geplaatst", "text": "T1 · EURUSD · LONG: limiet 1.0709 · SL 1.07002 · TP 1.07184 · 0.1 lot · geldig tot 480 M15-candles", "order": "T1-EUR-2612221115-1", "discord": true}
+{"time": "2026-12-22 11:26:28.802341", "kind": "gevuld", "text": "T1 · EURUSD · LONG: gevuld op 1.07087 · SL 1.07002 · TP 1.07184", "order": "T1-EUR-2612221115-1", "discord": true}
+{"time": "2026-12-22 11:26:28.802341", "kind": "wacht", "text": "T1 · EURUSD · LONG: geparkeerd: er loopt nu een trade van deze setup op dit pair", "order": "T1-EUR-2612221045-1", "discord": true}
+{"time": "2026-12-22 11:30:18.852832", "kind": "scan", "text": "scan tot 22-12 11:30 · 0 nieuw, 0 gemist · 19.0s"}
+{"time": "2026-12-22 11:45:19.166940", "kind": "scan", "text": "scan tot 22-12 11:45 · 0 nieuw, 0 gemist · 18.0s"}
+{"time": "2026-12-22 12:00:18.525761", "kind": "scan", "text": "scan tot 22-12 12:00 · 0 nieuw, 0 gemist · 18.6s"}
+{"time": "2026-12-22 12:07:28.259940", "kind": "gesloten", "text": "T1 · EURUSD · LONG: gesloten (TP) op 1.07187 · +1.09R · +10.0 pips · +8.67", "order": "T1-EUR-2612221115-1", "discord": true}
+{"time": "2026-12-22 12:07:28.259940", "kind": "geannuleerd", "text": "T1 · EURUSD · LONG: TP-niveau eerst geraakt vóór de vulling", "order": "T1-EUR-2612221045-1", "discord": true}
+{"time": "2026-12-22 12:15:18.345417", "kind": "scan", "text": "scan tot 22-12 12:15 · 1 nieuw, 0 gemist · 14.9s"}
+{"time": "2026-12-22 12:15:18.345417", "kind": "geplaatst", "text": "T1 · EURUSD · LONG: limiet 1.07133 · SL 1.07059 · TP 1.0728 · 0.1 lot · geldig tot 480 M15-candles", "order": "T1-EUR-2612221215-1", "discord": true}

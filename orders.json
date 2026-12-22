@@ -4515,9 +4515,9 @@
     "kosten": "<0,1R",
     "nfp_dag": "nee"
    },
-   "state": "geplaatst",
-   "reason": "limiet 1.06999 · SL 1.06783 · TP 1.07184 · 0.1 lot · geldig tot 480 M15-candles",
-   "ticket": 2188906909,
+   "state": "geannuleerd",
+   "reason": "TP-niveau eerst geraakt vóór de vulling",
+   "ticket": null,
    "position": null,
    "sl": 1.06783,
    "tp": 1.07184,
@@ -4534,14 +4534,24 @@
    "net": null,
    "r_net": null,
    "pips": null,
-   "parked": false,
+   "parked": true,
    "close_why": null,
-   "checked_bar": "2026-12-22 11:00:00",
+   "checked_bar": "2026-12-22 11:45:00",
    "history": [
     [
      "2026-12-22 10:45:12.890646",
      "geplaatst",
      "T1 · EURUSD · LONG: limiet 1.06999 · SL 1.06783 · TP 1.07184 · 0.1 lot · geldig tot 480 M15-candles"
+    ],
+    [
+     "2026-12-22 11:26:28.802341",
+     "wacht",
+     "T1 · EURUSD · LONG: geparkeerd: er loopt nu een trade van deze setup op dit pair"
+    ],
+    [
+     "2026-12-22 12:07:28.259940",
+     "geannuleerd",
+     "T1 · EURUSD · LONG: TP-niveau eerst geraakt vóór de vulling"
     ]
    ]
   },
@@ -4585,12 +4595,92 @@
     "kosten": "0,1–0,2R",
     "nfp_dag": "nee"
    },
-   "state": "geplaatst",
-   "reason": "limiet 1.0709 · SL 1.07002 · TP 1.07184 · 0.1 lot · geldig tot 480 M15-candles",
+   "state": "gesloten",
+   "reason": "gesloten (TP) op 1.07187 · +1.09R · +10.0 pips · +8.67",
    "ticket": 2188984517,
-   "position": null,
+   "position": 2188984517,
    "sl": 1.07002,
    "tp": 1.07184,
+   "fill_px": 1.07087,
+   "fill_time": "2026-12-22 11:26:25",
+   "exit_px": 1.07187,
+   "exit_time": "2026-12-22 12:07:25",
+   "exit_reason": "TP",
+   "risk_px": 0.0008500000000000174,
+   "risk_money": 7.9399999999999995,
+   "profit": 9.33,
+   "commission": -0.66,
+   "swap": 0.0,
+   "net": 8.67,
+   "r_net": 1.0919395465994963,
+   "pips": 10.000000000001119,
+   "parked": false,
+   "close_why": null,
+   "checked_bar": null,
+   "history": [
+    [
+     "2026-12-22 11:15:15.796960",
+     "geplaatst",
+     "T1 · EURUSD · LONG: limiet 1.0709 · SL 1.07002 · TP 1.07184 · 0.1 lot · geldig tot 480 M15-candles"
+    ],
+    [
+     "2026-12-22 11:26:28.802341",
+     "gevuld",
+     "T1 · EURUSD · LONG: gevuld op 1.07087 · SL 1.07002 · TP 1.07184"
+    ],
+    [
+     "2026-12-22 12:07:28.259940",
+     "gesloten",
+     "T1 · EURUSD · LONG: gesloten (TP) op 1.07187 · +1.09R · +10.0 pips · +8.67"
+    ]
+   ]
+  },
+  {
+   "id": "T1-EUR-2612221215-1",
+   "key": "Test #1 (FVG)|EURUSD|2026-12-22 12:15|LONG|1.071329",
+   "setup": "Test #1 (FVG)",
+   "market": "EURUSD",
+   "direction": "LONG",
+   "kind": "limit",
+   "t_sig": "2026-12-22 12:15:00",
+   "anchor": 1.07068,
+   "atr": 0.0007635714285713714,
+   "limit": 1.07132944,
+   "tp_plan": 1.0728,
+   "cancel": 1.0727810342857138,
+   "max_rr": 2.0,
+   "valid_until": null,
+   "valid_bars": 480,
+   "close_eod": false,
+   "tp_mode": "vast",
+   "leg_high": null,
+   "lot": 0.1,
+   "magic": 710101,
+   "features": {
+    "soort": "FVG",
+    "richting": "long",
+    "sweep_dag": "nee",
+    "fvg_nummer": "derde+",
+    "trend_m15": "tegen",
+    "trend_h1": "tegen",
+    "trend_h4": "neutraal",
+    "trend_d1": "tegen",
+    "sessie": "Londen",
+    "weekdag": "di",
+    "volatiliteit": "hoog",
+    "amd_variant": "n.v.t.",
+    "zone_tf": "n.v.t.",
+    "zone_entry": "n.v.t.",
+    "sweep_azie": "nee",
+    "kosten": ">0,2R",
+    "nfp_dag": "nee"
+   },
+   "state": "geplaatst",
+   "reason": "limiet 1.07133 · SL 1.07059 · TP 1.0728 · 0.1 lot · geldig tot 480 M15-candles",
+   "ticket": 2189124218,
+   "position": null,
+   "sl": 1.07059,
+   "tp": 1.0728,
    "fill_px": null,
    "fill_time": null,
    "exit_px": null,
@@ -4609,13 +4699,13 @@
    "checked_bar": null,
    "history": [
     [
-     "2026-12-22 11:15:15.796960",
+     "2026-12-22 12:15:18.345417",
      "geplaatst",
-     "T1 · EURUSD · LONG: limiet 1.0709 · SL 1.07002 · TP 1.07184 · 0.1 lot · geldig tot 480 M15-candles"
+     "T1 · EURUSD · LONG: limiet 1.07133 · SL 1.07059 · TP 1.0728 · 0.1 lot · geldig tot 480 M15-candles"
     ]
    ]
   }
  ],
  "paused": false,
- "last_scan": "2026-12-22 11:15:00"
+ "last_scan": "2026-12-22 12:15:00"
 }

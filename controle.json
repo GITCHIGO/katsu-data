@@ -705,9 +705,29 @@
    "bt_sl": 1.07002,
    "bt_exit": "2026-12-22 12:00:00",
    "bt_exit_px": 1.07184
+  },
+  {
+   "key": "Test #1 (FVG)|EURUSD|2026-12-22 12:15|LONG|1.071329",
+   "setup": "T1",
+   "markt": "EURUSD",
+   "t_sig": "2026-12-22 12:15",
+   "richting": "LONG",
+   "bt_fill": 1.07132944,
+   "bt_uit": "SL",
+   "bt_R": -1.14876122471055,
+   "live_fill": 1.0713300000000001,
+   "live_uit": "SL",
+   "live_R": -1.0955137481910275,
+   "slippage_pips": 0.005600000001493299,
+   "commissie": -0.66,
+   "swap": 0.0,
+   "status": "gelijk",
+   "bt_sl": 1.07059,
+   "bt_exit": "2026-12-22 12:15:00",
+   "bt_exit_px": 1.07056
   }
  ],
- "overeenkomst": 0.896551724137931,
- "n_trades": 29,
- "n_gelijk": 26
+ "overeenkomst": 0.9,
+ "n_trades": 30,
+ "n_gelijk": 27
 }

@@ -57,3 +57,10 @@
 {"time": "2026-12-28 13:45:19.840432", "kind": "scan", "text": "scan tot 28-12 13:45 · 0 nieuw, 0 gemist · 14.2s"}
 {"time": "2026-12-28 14:00:17.880935", "kind": "scan", "text": "scan tot 28-12 14:00 · 0 nieuw, 0 gemist · 16.9s"}
 {"time": "2026-12-28 14:15:16.078260", "kind": "scan", "text": "scan tot 28-12 14:15 · 0 nieuw, 0 gemist · 15.7s"}
+{"time": "2026-12-28 14:30:13.230613", "kind": "scan", "text": "scan tot 28-12 14:30 · 0 nieuw, 0 gemist · 15.5s"}
+{"time": "2026-12-28 14:45:10.590663", "kind": "scan", "text": "scan tot 28-12 14:45 · 0 nieuw, 0 gemist · 13.1s"}
+{"time": "2026-12-28 15:00:15.049905", "kind": "scan", "text": "scan tot 28-12 15:00 · 1 nieuw, 0 gemist · 21.7s"}
+{"time": "2026-12-28 15:00:15.049905", "kind": "geplaatst", "text": "T1 · GBPUSD · LONG: limiet 1.27708 · SL 1.27576 · TP 1.27825 · 0.1 lot · geldig tot 480 M15-candles", "order": "T1-GBP-2612281500-1", "discord": true}
+{"time": "2026-12-28 15:11:17.902602", "kind": "geannuleerd", "text": "T1 · GBPUSD · LONG: TP-niveau eerst geraakt vóór de vulling", "order": "T1-GBP-2612281500-1", "discord": true}
+{"time": "2026-12-28 15:15:17.982509", "kind": "scan", "text": "scan tot 28-12 15:15 · 1 nieuw, 0 gemist · 19.7s"}
+{"time": "2026-12-28 15:15:17.982509", "kind": "geplaatst", "text": "T1 · GBPUSD · LONG: limiet 1.27746 · SL 1.27576 · TP 1.27954 · 0.1 lot · geldig tot 480 M15-candles", "order": "T1-GBP-2612281515-1", "discord": true}

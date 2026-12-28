@@ -952,6 +952,40 @@
    "magic": 710101,
    "commentaar": "[sl 1.07059]",
    "reden": 4
+  },
+  {
+   "ticket": 1769073778,
+   "order": 2198494926,
+   "positie": 2198494926,
+   "tijd": "2026-12-28 15:44:14",
+   "symbool": "GBPUSD",
+   "type": 0,
+   "entry": 0,
+   "volume": 0.1,
+   "prijs": 1.27746,
+   "winst": 0.0,
+   "commissie": -0.33,
+   "swap": 0.0,
+   "magic": 710101,
+   "commentaar": "T1-GBP-2612281515-1",
+   "reden": 3
+  },
+  {
+   "ticket": 1769466366,
+   "order": 2199062223,
+   "positie": 2198494926,
+   "tijd": "2026-12-28 19:32:11",
+   "symbool": "GBPUSD",
+   "type": 1,
+   "entry": 1,
+   "volume": 0.1,
+   "prijs": 1.2757399999999999,
+   "winst": -16.13,
+   "commissie": -0.33,
+   "swap": 0.0,
+   "magic": 710101,
+   "commentaar": "[sl 1.27576]",
+   "reden": 4
   }
  ]
 }

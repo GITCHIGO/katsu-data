@@ -73,3 +73,8 @@
 {"time": "2026-12-31 16:45:18.519129", "kind": "scan", "text": "scan tot 31-12 16:45 · 0 nieuw, 0 gemist · 17.2s"}
 {"time": "2026-12-31 17:00:17.208402", "kind": "scan", "text": "scan tot 31-12 17:00 · 0 nieuw, 0 gemist · 24.7s"}
 {"time": "2026-12-31 17:15:13.350882", "kind": "scan", "text": "scan tot 31-12 17:15 · 0 nieuw, 0 gemist · 26.6s"}
+{"time": "2026-12-31 17:30:12.380394", "kind": "scan", "text": "scan tot 31-12 17:30 · 0 nieuw, 0 gemist · 22.2s"}
+{"time": "2026-12-31 17:45:15.941180", "kind": "scan", "text": "scan tot 31-12 17:45 · 0 nieuw, 0 gemist · 16.2s"}
+{"time": "2026-12-31 17:50:03.378771", "kind": "geannuleerd", "text": "T1 · GBPUSD · SHORT: TP-niveau eerst geraakt vóór de vulling", "order": "T1-GBP-2612311530-1", "discord": true}
+{"time": "2026-12-31 18:00:13.720880", "kind": "scan", "text": "scan tot 31-12 18:00 · 0 nieuw, 0 gemist · 21.8s"}
+{"time": "2026-12-31 18:15:16.965303", "kind": "scan", "text": "scan tot 31-12 18:15 · 0 nieuw, 0 gemist · 18.3s"}

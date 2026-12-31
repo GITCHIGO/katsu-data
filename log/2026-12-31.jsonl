@@ -61,3 +61,11 @@
 {"time": "2026-12-31 14:45:14.729716", "kind": "scan", "text": "scan tot 31-12 14:45 · 0 nieuw, 0 gemist · 18.2s"}
 {"time": "2026-12-31 15:00:10.727835", "kind": "scan", "text": "scan tot 31-12 15:00 · 0 nieuw, 0 gemist · 19.2s"}
 {"time": "2026-12-31 15:15:11.298394", "kind": "scan", "text": "scan tot 31-12 15:15 · 0 nieuw, 0 gemist · 18.9s"}
+{"time": "2026-12-31 15:30:11.525543", "kind": "scan", "text": "scan tot 31-12 15:30 · 1 nieuw, 0 gemist · 17.2s"}
+{"time": "2026-12-31 15:30:11.525543", "kind": "geplaatst", "text": "T1 · GBPUSD · SHORT: limiet 1.27068 · SL 1.27193 · TP 1.26817 · 0.1 lot · geldig tot 480 M15-candles", "order": "T1-GBP-2612311530-1", "discord": true}
+{"time": "2026-12-31 15:45:10.094118", "kind": "scan", "text": "scan tot 31-12 15:45 · 1 nieuw, 0 gemist · 17.9s"}
+{"time": "2026-12-31 15:45:10.094118", "kind": "geplaatst", "text": "T1 · GBPUSD · SHORT: limiet 1.27001 · SL 1.27193 · TP 1.26618 · 0.1 lot · geldig tot 480 M15-candles", "order": "T1-GBP-2612311545-1", "discord": true}
+{"time": "2026-12-31 15:57:19.266415", "kind": "gevuld", "text": "T1 · GBPUSD · SHORT: gevuld op 1.27004 · SL 1.27193 · TP 1.26626", "order": "T1-GBP-2612311545-1", "discord": true}
+{"time": "2026-12-31 15:57:19.266415", "kind": "wacht", "text": "T1 · GBPUSD · SHORT: geparkeerd: er loopt nu een trade van deze setup op dit pair", "order": "T1-GBP-2612311530-1", "discord": true}
+{"time": "2026-12-31 16:00:19.337282", "kind": "scan", "text": "scan tot 31-12 16:00 · 0 nieuw, 0 gemist · 20.5s"}
+{"time": "2026-12-31 16:15:14.788643", "kind": "scan", "text": "scan tot 31-12 16:15 · 0 nieuw, 0 gemist · 19.0s"}

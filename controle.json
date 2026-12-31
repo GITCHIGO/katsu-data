@@ -1,9 +1,9 @@
 {
  "start": "2026-10-21 08:30:00",
  "signalen": {
-  "backtest": 63,
-  "live": 63,
-  "gelijk": 63,
+  "backtest": 65,
+  "live": 65,
+  "gelijk": 65,
   "pct": 1.0,
   "alleen_backtest": [],
   "alleen_live": []
@@ -745,9 +745,29 @@
    "bt_sl": 1.27576,
    "bt_exit": "2026-12-28 19:30:00",
    "bt_exit_px": 1.27573
+  },
+  {
+   "key": "Test #1 (FVG)|GBPUSD|2026-12-31 15:45|SHORT|1.270012",
+   "setup": "T1",
+   "markt": "GBPUSD",
+   "t_sig": "2026-12-31 15:45",
+   "richting": "SHORT",
+   "bt_fill": 1.27001202,
+   "bt_uit": "loopt",
+   "bt_R": null,
+   "live_fill": 1.27004,
+   "live_uit": "loopt",
+   "live_R": null,
+   "slippage_pips": -0.2798000000003853,
+   "commissie": null,
+   "swap": null,
+   "status": "gelijk (loopt)",
+   "bt_sl": 1.27193,
+   "bt_exit": null,
+   "bt_exit_px": null
   }
  ],
- "overeenkomst": 0.9032258064516129,
- "n_trades": 31,
- "n_gelijk": 28
+ "overeenkomst": 0.90625,
+ "n_trades": 32,
+ "n_gelijk": 29
 }

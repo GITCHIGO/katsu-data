@@ -1,6 +1,6 @@
 {
- "tijd_server": "2027-01-02 12:18:00.118029",
- "tijd_utc": "2027-01-02T10:18:00+00:00",
+ "tijd_server": "2027-01-02 13:18:01.691578",
+ "tijd_utc": "2027-01-02T11:18:01+00:00",
  "verbonden": true,
  "niet_verbonden_sinds": null,
  "stand": "orders",
@@ -13,7 +13,7 @@
   "balance": 4843.7,
   "equity": 4873.19
  },
- "laatste_scan": "2027-01-02 12:15:17.626869",
+ "laatste_scan": "2027-01-02 13:15:12.789444",
  "open_trades": [
   "T1-GBP-2612311545-1"
  ],
